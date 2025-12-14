@@ -1,0 +1,238 @@
+[32mINFO    [0m Test_Saucedemo_validation:Test_Saucedemo_validation.py:102  Running TC03–TC10 Flow Test For User: standard_user
+[32mINFO    [0m keywords.keyword_step_runner:keyword_step_runner.py:35 Step 1: Executing keyword 'open_url' with value 'config.base_url'
+[32mINFO    [0m pages.login_page:login_page.py:48 Navigating to URL: config.base_url
+[32mINFO    [0m pages.base_page:base_page.py:58 Navigating to URL: https://www.saucedemo.com/
+[32mINFO    [0m pages.base_page:base_page.py:90 Waiting for URL to be: https://www.saucedemo.com/
+[32mINFO    [0m keywords.keywords_login:keywords_login.py:32 Navigated to webpage
+[32mINFO    [0m keywords.keyword_step_runner:keyword_step_runner.py:35 Step 2: Executing keyword 'enter_username' with value 'standard_user'
+[32mINFO    [0m pages.login_page:login_page.py:57 Typing username: standard_user
+[32mINFO    [0m pages.base_page:base_page.py:51 Text entry successful
+[32mINFO    [0m keywords.keywords_login:keywords_login.py:40 Entered username: standard_user
+[32mINFO    [0m keywords.keyword_step_runner:keyword_step_runner.py:35 Step 3: Executing keyword 'enter_password' with value 'secret_sauce'
+[32mINFO    [0m pages.login_page:login_page.py:65 Typing password
+[32mINFO    [0m pages.base_page:base_page.py:51 Text entry successful
+[32mINFO    [0m keywords.keywords_login:keywords_login.py:48 Entered password
+[32mINFO    [0m keywords.keyword_step_runner:keyword_step_runner.py:35 Step 4: Executing keyword 'click_login' with value ''
+[32mINFO    [0m pages.login_page:login_page.py:73 Clicking Login button
+[32mINFO    [0m pages.base_page:base_page.py:40 Click successful
+[32mINFO    [0m keywords.keywords_login:keywords_login.py:56 Clicked login button
+[32mINFO    [0m keywords.keyword_step_runner:keyword_step_runner.py:35 Step 5: Executing keyword 'verify_cart_icon' with value ''
+[32mINFO    [0m keywords.keywords_inventory:keywords_inventory.py:80 Verifying cart icon after login
+[32mINFO    [0m pages.inventory_page:inventory_page.py:98 Cart icon visible → True
+[32mINFO    [0m pages.base_page:base_page.py:139 Capturing screenshot → TC04_cart_icon.png
+[32mINFO    [0m pages.inventory_page:inventory_page.py:108 Clicking Cart icon
+[32mINFO    [0m pages.base_page:base_page.py:40 Click successful
+[32mINFO    [0m pages.base_page:base_page.py:99 Fetching current URL
+[32mINFO    [0m pages.base_page:base_page.py:99 Fetching current URL
+[32mINFO    [0m keywords.keywords_inventory:keywords_inventory.py:94 Cart icon validated successfully.
+[32mINFO    [0m keywords.keyword_step_runner:keyword_step_runner.py:35 Step 6: Executing keyword 'select_sort_option' with value 'lohi'
+[32mINFO    [0m pages.inventory_page:inventory_page.py:195 Selecting sort option → lohi
+[32mINFO    [0m keywords.keywords_inventory:keywords_inventory.py:234 Successfully selected sort option: lohi
+[32mINFO    [0m pages.base_page:base_page.py:139 Capturing screenshot → TC09_sorting.png
+[32mINFO    [0m keywords.keyword_step_runner:keyword_step_runner.py:35 Step 7: Executing keyword 'verify_sorting' with value 'lohi'
+[32mINFO    [0m pages.base_page:base_page.py:139 Capturing screenshot → TC09_sorting_lohi.png
+[32mINFO    [0m keywords.keywords_inventory:keywords_inventory.py:291 Sorting verified successfully → lohi
+[32mINFO    [0m keywords.keywords_inventory:keywords_inventory.py:306 Sorting Low->High verified
+[32mINFO    [0m keywords.keyword_step_runner:keyword_step_runner.py:35 Step 8: Executing keyword 'select_sort_option' with value 'za'
+[32mINFO    [0m pages.inventory_page:inventory_page.py:195 Selecting sort option → za
+[32mINFO    [0m keywords.keywords_inventory:keywords_inventory.py:234 Successfully selected sort option: za
+[32mINFO    [0m pages.base_page:base_page.py:139 Capturing screenshot → TC09_sorting.png
+[32mINFO    [0m keywords.keyword_step_runner:keyword_step_runner.py:35 Step 9: Executing keyword 'verify_sorting' with value 'ztoa'
+[32mINFO    [0m pages.base_page:base_page.py:139 Capturing screenshot → TC09_sorting_ztoa.png
+[32mINFO    [0m keywords.keywords_inventory:keywords_inventory.py:291 Sorting verified successfully → ztoa
+[32mINFO    [0m keywords.keywords_inventory:keywords_inventory.py:306 Sorting Z->A verified
+[32mINFO    [0m keywords.keyword_step_runner:keyword_step_runner.py:35 Step 10: Executing keyword 'select_sort_option' with value 'hilo'
+[32mINFO    [0m pages.inventory_page:inventory_page.py:195 Selecting sort option → hilo
+[32mINFO    [0m keywords.keywords_inventory:keywords_inventory.py:234 Successfully selected sort option: hilo
+[32mINFO    [0m pages.base_page:base_page.py:139 Capturing screenshot → TC09_sorting.png
+[32mINFO    [0m keywords.keyword_step_runner:keyword_step_runner.py:35 Step 11: Executing keyword 'verify_sorting' with value 'hilo'
+[32mINFO    [0m pages.base_page:base_page.py:139 Capturing screenshot → TC09_sorting_hilo.png
+[32mINFO    [0m keywords.keywords_inventory:keywords_inventory.py:291 Sorting verified successfully → hilo
+[32mINFO    [0m keywords.keywords_inventory:keywords_inventory.py:306 Sorting High->Low verified
+[32mINFO    [0m keywords.keyword_step_runner:keyword_step_runner.py:35 Step 12: Executing keyword 'select_sort_option' with value 'az'
+[32mINFO    [0m pages.inventory_page:inventory_page.py:195 Selecting sort option → az
+[32mINFO    [0m keywords.keywords_inventory:keywords_inventory.py:234 Successfully selected sort option: az
+[32mINFO    [0m pages.base_page:base_page.py:139 Capturing screenshot → TC09_sorting.png
+[32mINFO    [0m keywords.keyword_step_runner:keyword_step_runner.py:35 Step 13: Executing keyword 'verify_sorting' with value 'atoz'
+[32mINFO    [0m pages.base_page:base_page.py:139 Capturing screenshot → TC09_sorting_atoz.png
+[32mINFO    [0m keywords.keywords_inventory:keywords_inventory.py:291 Sorting verified successfully → atoz
+[32mINFO    [0m keywords.keywords_inventory:keywords_inventory.py:306 Sorting A->Z verified
+[32mINFO    [0m keywords.keyword_step_runner:keyword_step_runner.py:35 Step 14: Executing keyword 'click_menu' with value ''
+[32mINFO    [0m keywords.keywords_inventory:keywords_inventory.py:31 Clicking menu button
+[32mINFO    [0m pages.base_page:base_page.py:40 Click successful
+[32mINFO    [0m keywords.keyword_step_runner:keyword_step_runner.py:35 Step 15: Executing keyword 'random_select_products' with value '4'
+[32mINFO    [0m keywords.keywords_inventory:keywords_inventory.py:111 Selecting 4 random products
+[32mINFO    [0m pages.inventory_page:inventory_page.py:134 Product Sauce Labs Backpack | 29.99
+[32mINFO    [0m pages.inventory_page:inventory_page.py:134 Product Sauce Labs Bike Light | 9.99
+[32mINFO    [0m pages.inventory_page:inventory_page.py:134 Product Sauce Labs Bolt T-Shirt | 15.99
+[32mINFO    [0m pages.inventory_page:inventory_page.py:134 Product Sauce Labs Fleece Jacket | 49.99
+[32mINFO    [0m pages.inventory_page:inventory_page.py:134 Product Sauce Labs Onesie | 7.99
+[32mINFO    [0m pages.inventory_page:inventory_page.py:134 Product Test.allTheThings() T-Shirt (Red) | 15.99
+[32mINFO    [0m pages.inventory_page:inventory_page.py:147 Randomly selected 4 products
+[32mINFO    [0m keywords.keywords_inventory:keywords_inventory.py:117 
+ Randomly Selected Products
+[32mINFO    [0m pages.base_page:base_page.py:139 Capturing screenshot → TC05_random_select_products.png
+[32mINFO    [0m keywords.keywords_inventory:keywords_inventory.py:123 Product: Sauce Labs Fleece Jacket | Price: 49.99
+[32mINFO    [0m keywords.keywords_inventory:keywords_inventory.py:123 Product: Sauce Labs Onesie | Price: 7.99
+[32mINFO    [0m keywords.keywords_inventory:keywords_inventory.py:123 Product: Sauce Labs Bolt T-Shirt | Price: 15.99
+[32mINFO    [0m keywords.keywords_inventory:keywords_inventory.py:123 Product: Sauce Labs Backpack | Price: 29.99
+[32mINFO    [0m keywords.keywords_inventory:keywords_inventory.py:141 Random selection test passed successfully.
+[32mINFO    [0m keywords.keyword_step_runner:keyword_step_runner.py:35 Step 16: Executing keyword 'add_selected_to_cart' with value ''
+[32mINFO    [0m keywords.keywords_inventory:keywords_inventory.py:158 Adding selected products to cart
+[32mINFO    [0m pages.inventory_page:inventory_page.py:163 product added to cart Sauce Labs Fleece Jacket
+[32mINFO    [0m pages.base_page:base_page.py:139 Capturing screenshot → TC06_add_to_cart_selected_products.png
+[32mINFO    [0m keywords.keywords_inventory:keywords_inventory.py:166 Added to cart: Sauce Labs Fleece Jacket
+[32mINFO    [0m pages.inventory_page:inventory_page.py:163 product added to cart Sauce Labs Onesie
+[32mINFO    [0m pages.base_page:base_page.py:139 Capturing screenshot → TC06_add_to_cart_selected_products.png
+[32mINFO    [0m keywords.keywords_inventory:keywords_inventory.py:166 Added to cart: Sauce Labs Onesie
+[32mINFO    [0m pages.inventory_page:inventory_page.py:163 product added to cart Sauce Labs Bolt T-Shirt
+[32mINFO    [0m pages.base_page:base_page.py:139 Capturing screenshot → TC06_add_to_cart_selected_products.png
+[32mINFO    [0m keywords.keywords_inventory:keywords_inventory.py:166 Added to cart: Sauce Labs Bolt T-Shirt
+[32mINFO    [0m pages.inventory_page:inventory_page.py:163 product added to cart Sauce Labs Backpack
+[32mINFO    [0m pages.base_page:base_page.py:139 Capturing screenshot → TC06_add_to_cart_selected_products.png
+[32mINFO    [0m keywords.keywords_inventory:keywords_inventory.py:166 Added to cart: Sauce Labs Backpack
+[32mINFO    [0m keywords.keyword_step_runner:keyword_step_runner.py:35 Step 17: Executing keyword 'verify_cart_count' with value '4'
+[32mINFO    [0m pages.inventory_page:inventory_page.py:177 Cart count → 4
+[32mINFO    [0m keywords.keywords_inventory:keywords_inventory.py:191 Cart badge displayed count = 4
+[32mINFO    [0m pages.base_page:base_page.py:139 Capturing screenshot → TC06_verify_cart_count.png
+[32mINFO    [0m keywords.keywords_inventory:keywords_inventory.py:213 Cart count verified -> 4
+[32mINFO    [0m keywords.keyword_step_runner:keyword_step_runner.py:35 Step 18: Executing keyword 'reset_app_state' with value ''
+[32mINFO    [0m pages.inventory_page:inventory_page.py:215 Resetting app state
+[32mINFO    [0m pages.base_page:base_page.py:40 Click successful
+[32mINFO    [0m keywords.keywords_inventory:keywords_inventory.py:317 Reset App State clicked
+[32mINFO    [0m keywords.keyword_step_runner:keyword_step_runner.py:35 Step 19: Executing keyword 'verify_cart_empty' with value ''
+[32mINFO    [0m pages.inventory_page:inventory_page.py:180 Cart badge not visible → count = 0
+[32mINFO    [0m pages.base_page:base_page.py:139 Capturing screenshot → TC10_Reset_App.png
+[32mINFO    [0m keywords.keywords_inventory:keywords_inventory.py:344 Cart empty verification passed
+[32mINFO    [0m keywords.keyword_step_runner:keyword_step_runner.py:35 Step 20: Executing keyword 'verify_products_reset' with value ''
+[32mINFO    [0m keywords.keywords_inventory:keywords_inventory.py:365 All products reset to default state
+[32mINFO    [0m keywords.keyword_step_runner:keyword_step_runner.py:35 Step 21: Executing keyword 'random_select_products' with value '4'
+[32mINFO    [0m keywords.keywords_inventory:keywords_inventory.py:111 Selecting 4 random products
+[32mINFO    [0m pages.inventory_page:inventory_page.py:134 Product Sauce Labs Backpack | 29.99
+[32mINFO    [0m pages.inventory_page:inventory_page.py:134 Product Sauce Labs Bike Light | 9.99
+[32mINFO    [0m pages.inventory_page:inventory_page.py:134 Product Sauce Labs Bolt T-Shirt | 15.99
+[32mINFO    [0m pages.inventory_page:inventory_page.py:134 Product Sauce Labs Fleece Jacket | 49.99
+[32mINFO    [0m pages.inventory_page:inventory_page.py:134 Product Sauce Labs Onesie | 7.99
+[32mINFO    [0m pages.inventory_page:inventory_page.py:134 Product Test.allTheThings() T-Shirt (Red) | 15.99
+[32mINFO    [0m pages.inventory_page:inventory_page.py:147 Randomly selected 4 products
+[32mINFO    [0m keywords.keywords_inventory:keywords_inventory.py:117 
+ Randomly Selected Products
+[32mINFO    [0m pages.base_page:base_page.py:139 Capturing screenshot → TC05_random_select_products.png
+[32mINFO    [0m keywords.keywords_inventory:keywords_inventory.py:123 Product: Sauce Labs Bolt T-Shirt | Price: 15.99
+[32mINFO    [0m keywords.keywords_inventory:keywords_inventory.py:123 Product: Sauce Labs Bike Light | Price: 9.99
+[32mINFO    [0m keywords.keywords_inventory:keywords_inventory.py:123 Product: Sauce Labs Onesie | Price: 7.99
+[32mINFO    [0m keywords.keywords_inventory:keywords_inventory.py:123 Product: Sauce Labs Backpack | Price: 29.99
+[32mINFO    [0m keywords.keywords_inventory:keywords_inventory.py:141 Random selection test passed successfully.
+[32mINFO    [0m keywords.keyword_step_runner:keyword_step_runner.py:35 Step 22: Executing keyword 'add_selected_to_cart' with value ''
+[32mINFO    [0m keywords.keywords_inventory:keywords_inventory.py:158 Adding selected products to cart
+[32mINFO    [0m pages.inventory_page:inventory_page.py:163 product added to cart Sauce Labs Bolt T-Shirt
+[32mINFO    [0m pages.base_page:base_page.py:139 Capturing screenshot → TC06_add_to_cart_selected_products.png
+[32mINFO    [0m keywords.keywords_inventory:keywords_inventory.py:166 Added to cart: Sauce Labs Bolt T-Shirt
+[32mINFO    [0m pages.inventory_page:inventory_page.py:163 product added to cart Sauce Labs Bike Light
+[32mINFO    [0m pages.base_page:base_page.py:139 Capturing screenshot → TC06_add_to_cart_selected_products.png
+[32mINFO    [0m keywords.keywords_inventory:keywords_inventory.py:166 Added to cart: Sauce Labs Bike Light
+[32mINFO    [0m pages.inventory_page:inventory_page.py:163 product added to cart Sauce Labs Onesie
+[32mINFO    [0m pages.base_page:base_page.py:139 Capturing screenshot → TC06_add_to_cart_selected_products.png
+[32mINFO    [0m keywords.keywords_inventory:keywords_inventory.py:166 Added to cart: Sauce Labs Onesie
+[32mINFO    [0m pages.inventory_page:inventory_page.py:163 product added to cart Sauce Labs Backpack
+[32mINFO    [0m pages.base_page:base_page.py:139 Capturing screenshot → TC06_add_to_cart_selected_products.png
+[32mINFO    [0m keywords.keywords_inventory:keywords_inventory.py:166 Added to cart: Sauce Labs Backpack
+[32mINFO    [0m keywords.keyword_step_runner:keyword_step_runner.py:35 Step 23: Executing keyword 'verify_cart_count' with value '4'
+[32mINFO    [0m pages.inventory_page:inventory_page.py:177 Cart count → 4
+[32mINFO    [0m keywords.keywords_inventory:keywords_inventory.py:191 Cart badge displayed count = 4
+[32mINFO    [0m pages.base_page:base_page.py:139 Capturing screenshot → TC06_verify_cart_count.png
+[32mINFO    [0m keywords.keywords_inventory:keywords_inventory.py:213 Cart count verified -> 4
+[32mINFO    [0m keywords.keyword_step_runner:keyword_step_runner.py:35 Step 24: Executing keyword 'open_cart_page' with value ''
+[32mINFO    [0m pages.cart_page:cart_page.py:64 Clicking cart icon to open cart page
+[32mINFO    [0m pages.base_page:base_page.py:40 Click successful
+[32mINFO    [0m keywords.keywords_cart:keywords_cart.py:51 Opened cart page
+[32mINFO    [0m keywords.keyword_step_runner:keyword_step_runner.py:35 Step 25: Executing keyword 'validate_cart_items' with value ''
+[32mINFO    [0m keywords.keywords_cart:keywords_cart.py:65 Validating cart items against selected products
+[32mINFO    [0m pages.cart_page:cart_page.py:42 Reading cart items
+[32mINFO    [0m pages.cart_page:cart_page.py:53 Cart Item: Sauce Labs Bolt T-Shirt | Price: 15.99
+[32mINFO    [0m pages.cart_page:cart_page.py:53 Cart Item: Sauce Labs Bike Light | Price: 9.99
+[32mINFO    [0m pages.cart_page:cart_page.py:53 Cart Item: Sauce Labs Onesie | Price: 7.99
+[32mINFO    [0m pages.cart_page:cart_page.py:53 Cart Item: Sauce Labs Backpack | Price: 29.99
+[32mINFO    [0m pages.cart_page:cart_page.py:55 Total cart items found: 4
+[32mINFO    [0m keywords.keywords_cart:keywords_cart.py:73 Product: Sauce Labs Bolt T-Shirt | Price: 15.99
+[32mINFO    [0m keywords.keywords_cart:keywords_cart.py:73 Product: Sauce Labs Bike Light | Price: 9.99
+[32mINFO    [0m keywords.keywords_cart:keywords_cart.py:73 Product: Sauce Labs Onesie | Price: 7.99
+[32mINFO    [0m keywords.keywords_cart:keywords_cart.py:73 Product: Sauce Labs Backpack | Price: 29.99
+[32mINFO    [0m pages.base_page:base_page.py:139 Capturing screenshot → TC07_validate_cart_items.png
+[32mINFO    [0m keywords.keywords_cart:keywords_cart.py:102 Cart items validated successfully
+[32mINFO    [0m keywords.keyword_step_runner:keyword_step_runner.py:35 Step 26: Executing keyword 'checkout_step_one' with value ''
+[32mINFO    [0m keywords.keywords_checkout:keywords_checkout.py:46 Starting checkout step one
+[32mINFO    [0m pages.checkout_page:checkout_page.py:56 Clicking Checkout button
+[32mINFO    [0m pages.base_page:base_page.py:40 Click successful
+[32mINFO    [0m pages.checkout_page:checkout_page.py:62 Entering first name → test
+[32mINFO    [0m pages.base_page:base_page.py:51 Text entry successful
+[32mINFO    [0m pages.checkout_page:checkout_page.py:68 Entering last name → user
+[32mINFO    [0m pages.base_page:base_page.py:51 Text entry successful
+[32mINFO    [0m pages.checkout_page:checkout_page.py:74 Entering postal code → 530216
+[32mINFO    [0m pages.base_page:base_page.py:51 Text entry successful
+[32mINFO    [0m pages.checkout_page:checkout_page.py:80 Clicking Continue button
+[32mINFO    [0m pages.base_page:base_page.py:40 Click successful
+[32mINFO    [0m keywords.keywords_checkout:keywords_checkout.py:53 Checkout step one completed successfully
+[32mINFO    [0m keywords.keyword_step_runner:keyword_step_runner.py:35 Step 27: Executing keyword 'validate_overview_page' with value ''
+[32mINFO    [0m keywords.keywords_checkout:keywords_checkout.py:78 Fetching items from overview page
+[32mINFO    [0m pages.checkout_page:checkout_page.py:91 Reading overview page products
+[32mINFO    [0m pages.checkout_page:checkout_page.py:106 Overview Item Sauce Labs Bolt T-Shirt | Price: 15.99
+[32mINFO    [0m pages.checkout_page:checkout_page.py:106 Overview Item Sauce Labs Bike Light | Price: 9.99
+[32mINFO    [0m pages.checkout_page:checkout_page.py:106 Overview Item Sauce Labs Onesie | Price: 7.99
+[32mINFO    [0m pages.checkout_page:checkout_page.py:106 Overview Item Sauce Labs Backpack | Price: 29.99
+[32mINFO    [0m pages.checkout_page:checkout_page.py:108 Total overview items found: 4
+[32mINFO    [0m keywords.keywords_checkout:keywords_checkout.py:82 
+ VALIDATING OVERVIEW PAGE ITEMS 
+[32mINFO    [0m keywords.keywords_checkout:keywords_checkout.py:85 
+Overview Page Items:
+[32mINFO    [0m keywords.keywords_checkout:keywords_checkout.py:87   ->Sauce Labs Bolt T-Shirt | 15.99
+[32mINFO    [0m keywords.keywords_checkout:keywords_checkout.py:87   ->Sauce Labs Bike Light | 9.99
+[32mINFO    [0m keywords.keywords_checkout:keywords_checkout.py:87   ->Sauce Labs Onesie | 7.99
+[32mINFO    [0m keywords.keywords_checkout:keywords_checkout.py:87   ->Sauce Labs Backpack | 29.99
+[32mINFO    [0m keywords.keywords_checkout:keywords_checkout.py:98 
+Comparing item 1:
+[32mINFO    [0m keywords.keywords_checkout:keywords_checkout.py:99 Selected : Sauce Labs Bolt T-Shirt | 15.99
+[32mINFO    [0m keywords.keywords_checkout:keywords_checkout.py:100 Overview : Sauce Labs Bolt T-Shirt | 15.99
+[32mINFO    [0m keywords.keywords_checkout:keywords_checkout.py:98 
+Comparing item 2:
+[32mINFO    [0m keywords.keywords_checkout:keywords_checkout.py:99 Selected : Sauce Labs Bike Light | 9.99
+[32mINFO    [0m keywords.keywords_checkout:keywords_checkout.py:100 Overview : Sauce Labs Bike Light | 9.99
+[32mINFO    [0m keywords.keywords_checkout:keywords_checkout.py:98 
+Comparing item 3:
+[32mINFO    [0m keywords.keywords_checkout:keywords_checkout.py:99 Selected : Sauce Labs Onesie | 7.99
+[32mINFO    [0m keywords.keywords_checkout:keywords_checkout.py:100 Overview : Sauce Labs Onesie | 7.99
+[32mINFO    [0m keywords.keywords_checkout:keywords_checkout.py:98 
+Comparing item 4:
+[32mINFO    [0m keywords.keywords_checkout:keywords_checkout.py:99 Selected : Sauce Labs Backpack | 29.99
+[32mINFO    [0m keywords.keywords_checkout:keywords_checkout.py:100 Overview : Sauce Labs Backpack | 29.99
+[32mINFO    [0m pages.base_page:base_page.py:139 Capturing screenshot → TC08_order_summary.png
+[32mINFO    [0m keywords.keywords_checkout:keywords_checkout.py:146 Order summary validated and screenshot saved at screenshot location:None
+[32mINFO    [0m pages.checkout_page:checkout_page.py:138 Fetching order summary values
+[32mINFO    [0m keywords.keywords_checkout:keywords_checkout.py:164 Overview page validated successfully
+[32mINFO    [0m keywords.keyword_step_runner:keyword_step_runner.py:35 Step 28: Executing keyword 'finish_checkout' with value ''
+[32mINFO    [0m pages.checkout_page:checkout_page.py:150 Clicking Finish button
+[32mINFO    [0m pages.base_page:base_page.py:40 Click successful
+[32mINFO    [0m pages.base_page:base_page.py:139 Capturing screenshot → TC08_finish_checkout.png
+[32mINFO    [0m keywords.keywords_checkout:keywords_checkout.py:180 Checkout finished successfully
+[32mINFO    [0m keywords.keyword_step_runner:keyword_step_runner.py:35 Step 29: Executing keyword 'validate_order_confirmation' with value ''
+[32mINFO    [0m pages.checkout_page:checkout_page.py:160 Order confirmation message → Thank you for your order!
+[32mINFO    [0m keywords.keywords_checkout:keywords_checkout.py:193 Order successfully placed and confirmation validated.
+[32mINFO    [0m keywords.keyword_step_runner:keyword_step_runner.py:35 Step 30: Executing keyword 'back_home' with value ''
+[32mINFO    [0m keywords.keywords_checkout:keywords_checkout.py:204 Navigating back to home page
+[32mINFO    [0m pages.checkout_page:checkout_page.py:167 Clicking Back Home button
+[32mINFO    [0m pages.base_page:base_page.py:40 Click successful
+[32mINFO    [0m keywords.keyword_step_runner:keyword_step_runner.py:35 Step 31: Executing keyword 'click_menu' with value 'success'
+[32mINFO    [0m keywords.keywords_inventory:keywords_inventory.py:31 Clicking menu button
+[32mINFO    [0m pages.base_page:base_page.py:40 Click successful
+[32mINFO    [0m keywords.keyword_step_runner:keyword_step_runner.py:35 Step 32: Executing keyword 'click_logout' with value ''
+[32mINFO    [0m keywords.keywords_inventory:keywords_inventory.py:42 Clicking Logout
+[32mINFO    [0m pages.inventory_page:inventory_page.py:233 Logging out user
+[32mINFO    [0m pages.base_page:base_page.py:40 Click successful
+[32mINFO    [0m keywords.keyword_step_runner:keyword_step_runner.py:35 Step 33: Executing keyword 'verify_logout' with value ''
+[32mINFO    [0m keywords.keywords_inventory:keywords_inventory.py:55 Verifying logout URL
+[32mINFO    [0m pages.base_page:base_page.py:139 Capturing screenshot → TC03_verify_logout.png
+[32mINFO    [0m pages.base_page:base_page.py:99 Fetching current URL
+[32mINFO    [0m pages.base_page:base_page.py:99 Fetching current URL
+[32mINFO    [0m keywords.keywords_inventory:keywords_inventory.py:63 Logout verified successfully
+[32mINFO    [0m conftest:conftest.py:116 ========== TEARDOWN: Closing Browser ==========
+[32mINFO    [0m root:conftest.py:117 Closing the browser

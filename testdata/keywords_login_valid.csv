@@ -1,0 +1,6 @@
+Testcase,Steps,Keyword,Value
+TC01,1,open_url,config.base_url
+TC01,2,enter_username,{username}
+TC01,3,enter_password,{password}
+TC01,4,click_login,
+TC01,5,verify_login_valid,{expected}

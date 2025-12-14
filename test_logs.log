@@ -1,0 +1,469 @@
+2025-12-14 13:14:01,150 - INFO - root - Logging configured successfully
+2025-12-14 13:14:01,295 - INFO - utility.json_csv_reader - Reading valid users from: D:/Poornima/Ofc/Automation_class/Code/Project3_Saucedemo_Automation/testdata/login_data.json
+2025-12-14 13:14:01,296 - INFO - utility.json_csv_reader - Reading invalid users from: D:/Poornima/Ofc/Automation_class/Code/Project3_Saucedemo_Automation/testdata/login_data.json
+2025-12-14 13:14:01,304 - INFO - conftest - ========== TEST SETUP STARTED ==========
+2025-12-14 13:14:01,305 - INFO - conftest - Selected browser: chrome
+2025-12-14 13:14:01,305 - INFO - conftest - Initializing Chrome browser...
+2025-12-14 13:14:01,305 - INFO - WDM - ====== WebDriver manager ======
+2025-12-14 13:14:03,891 - INFO - WDM - Get LATEST chromedriver version for google-chrome
+2025-12-14 13:14:04,366 - INFO - WDM - Get LATEST chromedriver version for google-chrome
+2025-12-14 13:14:04,737 - INFO - WDM - Get LATEST chromedriver version for google-chrome
+2025-12-14 13:14:05,496 - INFO - WDM - WebDriver version 143.0.7499.42 selected
+2025-12-14 13:14:05,502 - INFO - WDM - Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/143.0.7499.42/win32/chromedriver-win32.zip
+2025-12-14 13:14:05,502 - INFO - WDM - About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/143.0.7499.42/win32/chromedriver-win32.zip
+2025-12-14 13:14:06,031 - INFO - WDM - Driver downloading response is 200
+2025-12-14 13:14:06,554 - INFO - WDM - Get LATEST chromedriver version for google-chrome
+2025-12-14 13:14:07,097 - INFO - WDM - Driver has been saved in cache [C:\Users\ADMIN\.wdm\drivers\chromedriver\win64\143.0.7499.42]
+2025-12-14 13:14:10,744 - INFO - conftest - Launched Chrome browser in incognito mode
+2025-12-14 13:14:10,781 - INFO - conftest - ========== TEST SETUP COMPLETED ==========
+2025-12-14 13:14:10,881 - INFO - Test_Saucedemo_validation -  Running Test For User: standard_user
+2025-12-14 13:14:10,881 - INFO - keywords.keyword_step_runner - Step 1: Executing keyword 'open_url' with value 'config.base_url'
+2025-12-14 13:14:10,882 - INFO - pages.login_page - Navigating to URL: config.base_url
+2025-12-14 13:14:10,883 - INFO - pages.base_page - Navigating to URL: https://www.saucedemo.com/
+2025-12-14 13:14:11,793 - INFO - pages.base_page - Waiting for URL to be: https://www.saucedemo.com/
+2025-12-14 13:14:11,813 - INFO - keywords.keywords_login - Navigated to webpage
+2025-12-14 13:14:11,813 - INFO - keywords.keyword_step_runner - Step 2: Executing keyword 'enter_username' with value 'standard_user'
+2025-12-14 13:14:11,813 - INFO - pages.login_page - Typing username: standard_user
+2025-12-14 13:14:12,041 - INFO - pages.base_page - Text entry successful
+2025-12-14 13:14:12,041 - INFO - keywords.keywords_login - Entered username: standard_user
+2025-12-14 13:14:12,041 - INFO - keywords.keyword_step_runner - Step 3: Executing keyword 'enter_password' with value 'secret_sauce'
+2025-12-14 13:14:12,042 - INFO - pages.login_page - Typing password
+2025-12-14 13:14:12,170 - INFO - pages.base_page - Text entry successful
+2025-12-14 13:14:12,170 - INFO - keywords.keywords_login - Entered password
+2025-12-14 13:14:12,170 - INFO - keywords.keyword_step_runner - Step 4: Executing keyword 'click_login' with value ''
+2025-12-14 13:14:12,171 - INFO - pages.login_page - Clicking Login button
+2025-12-14 13:14:12,508 - INFO - pages.base_page - Click successful
+2025-12-14 13:14:12,508 - INFO - keywords.keywords_login - Clicked login button
+2025-12-14 13:14:12,509 - INFO - keywords.keyword_step_runner - Step 5: Executing keyword 'verify_login_valid' with value 'success'
+2025-12-14 13:14:12,514 - INFO - pages.base_page - Waiting for URL to be: https://www.saucedemo.com/inventory.html
+2025-12-14 13:14:13,054 - INFO - pages.base_page - Fetching page title
+2025-12-14 13:14:13,064 - INFO - keywords.keywords_login - page title validated for success Swag Labs,gotProducts
+2025-12-14 13:14:13,064 - INFO - pages.base_page - Fetching current URL
+2025-12-14 13:14:13,070 - INFO - keywords.keywords_login - page url validated for success
+2025-12-14 13:14:13,126 - INFO - Test_Saucedemo_validation -  Running Test For User: locked_out_user
+2025-12-14 13:14:13,126 - INFO - keywords.keyword_step_runner - Step 1: Executing keyword 'open_url' with value 'config.base_url'
+2025-12-14 13:14:13,127 - INFO - pages.login_page - Navigating to URL: config.base_url
+2025-12-14 13:14:13,127 - INFO - pages.base_page - Navigating to URL: https://www.saucedemo.com/
+2025-12-14 13:14:13,195 - INFO - pages.base_page - Waiting for URL to be: https://www.saucedemo.com/
+2025-12-14 13:14:13,205 - INFO - keywords.keywords_login - Navigated to webpage
+2025-12-14 13:14:13,206 - INFO - keywords.keyword_step_runner - Step 2: Executing keyword 'enter_username' with value 'locked_out_user'
+2025-12-14 13:14:13,207 - INFO - pages.login_page - Typing username: locked_out_user
+2025-12-14 13:14:13,310 - INFO - pages.base_page - Text entry successful
+2025-12-14 13:14:13,311 - INFO - keywords.keywords_login - Entered username: locked_out_user
+2025-12-14 13:14:13,311 - INFO - keywords.keyword_step_runner - Step 3: Executing keyword 'enter_password' with value 'secret_sauce'
+2025-12-14 13:14:13,312 - INFO - pages.login_page - Typing password
+2025-12-14 13:14:13,418 - INFO - pages.base_page - Text entry successful
+2025-12-14 13:14:13,418 - INFO - keywords.keywords_login - Entered password
+2025-12-14 13:14:13,418 - INFO - keywords.keyword_step_runner - Step 4: Executing keyword 'click_login' with value ''
+2025-12-14 13:14:13,419 - INFO - pages.login_page - Clicking Login button
+2025-12-14 13:14:13,504 - INFO - pages.base_page - Click successful
+2025-12-14 13:14:13,504 - INFO - keywords.keywords_login - Clicked login button
+2025-12-14 13:14:13,505 - INFO - keywords.keyword_step_runner - Step 5: Executing keyword 'verify_login_valid' with value 'locked_out'
+2025-12-14 13:14:13,790 - INFO - keywords.keywords_login - Locked out user message validated
+2025-12-14 13:14:13,800 - INFO - Test_Saucedemo_validation -  Running Test For User: performance_glitch_user
+2025-12-14 13:14:13,801 - INFO - keywords.keyword_step_runner - Step 1: Executing keyword 'open_url' with value 'config.base_url'
+2025-12-14 13:14:13,801 - INFO - pages.login_page - Navigating to URL: config.base_url
+2025-12-14 13:14:13,802 - INFO - pages.base_page - Navigating to URL: https://www.saucedemo.com/
+2025-12-14 13:14:13,842 - INFO - pages.base_page - Waiting for URL to be: https://www.saucedemo.com/
+2025-12-14 13:14:13,848 - INFO - keywords.keywords_login - Navigated to webpage
+2025-12-14 13:14:13,848 - INFO - keywords.keyword_step_runner - Step 2: Executing keyword 'enter_username' with value 'performance_glitch_user'
+2025-12-14 13:14:13,851 - INFO - pages.login_page - Typing username: performance_glitch_user
+2025-12-14 13:14:13,967 - INFO - pages.base_page - Text entry successful
+2025-12-14 13:14:13,967 - INFO - keywords.keywords_login - Entered username: performance_glitch_user
+2025-12-14 13:14:13,968 - INFO - keywords.keyword_step_runner - Step 3: Executing keyword 'enter_password' with value 'secret_sauce'
+2025-12-14 13:14:13,969 - INFO - pages.login_page - Typing password
+2025-12-14 13:14:14,077 - INFO - pages.base_page - Text entry successful
+2025-12-14 13:14:14,077 - INFO - keywords.keywords_login - Entered password
+2025-12-14 13:14:14,077 - INFO - keywords.keyword_step_runner - Step 4: Executing keyword 'click_login' with value ''
+2025-12-14 13:14:14,078 - INFO - pages.login_page - Clicking Login button
+2025-12-14 13:14:19,187 - INFO - pages.base_page - Click successful
+2025-12-14 13:14:19,187 - INFO - keywords.keywords_login - Clicked login button
+2025-12-14 13:14:19,188 - INFO - keywords.keyword_step_runner - Step 5: Executing keyword 'verify_login_valid' with value 'slow_login'
+2025-12-14 13:14:19,198 - INFO - pages.base_page - Waiting for URL to be: https://www.saucedemo.com/inventory.html
+2025-12-14 13:14:19,245 - INFO - keywords.keywords_login - Page Load Time:0.04705140000078245
+2025-12-14 13:14:19,564 - INFO - pages.base_page - Fetching current URL
+2025-12-14 13:14:19,590 - INFO - Test_Saucedemo_validation -  Running Test For User: problem_user
+2025-12-14 13:14:19,590 - INFO - keywords.keyword_step_runner - Step 1: Executing keyword 'open_url' with value 'config.base_url'
+2025-12-14 13:14:19,591 - INFO - pages.login_page - Navigating to URL: config.base_url
+2025-12-14 13:14:19,591 - INFO - pages.base_page - Navigating to URL: https://www.saucedemo.com/
+2025-12-14 13:14:19,639 - INFO - pages.base_page - Waiting for URL to be: https://www.saucedemo.com/
+2025-12-14 13:14:19,646 - INFO - keywords.keywords_login - Navigated to webpage
+2025-12-14 13:14:19,646 - INFO - keywords.keyword_step_runner - Step 2: Executing keyword 'enter_username' with value 'problem_user'
+2025-12-14 13:14:19,647 - INFO - pages.login_page - Typing username: problem_user
+2025-12-14 13:14:19,772 - INFO - pages.base_page - Text entry successful
+2025-12-14 13:14:19,772 - INFO - keywords.keywords_login - Entered username: problem_user
+2025-12-14 13:14:19,772 - INFO - keywords.keyword_step_runner - Step 3: Executing keyword 'enter_password' with value 'secret_sauce'
+2025-12-14 13:14:19,773 - INFO - pages.login_page - Typing password
+2025-12-14 13:14:19,877 - INFO - pages.base_page - Text entry successful
+2025-12-14 13:14:19,877 - INFO - keywords.keywords_login - Entered password
+2025-12-14 13:14:19,878 - INFO - keywords.keyword_step_runner - Step 4: Executing keyword 'click_login' with value ''
+2025-12-14 13:14:19,878 - INFO - pages.login_page - Clicking Login button
+2025-12-14 13:14:19,970 - INFO - pages.base_page - Click successful
+2025-12-14 13:14:19,971 - INFO - keywords.keywords_login - Clicked login button
+2025-12-14 13:14:19,971 - INFO - keywords.keyword_step_runner - Step 5: Executing keyword 'verify_login_valid' with value 'problem_image'
+2025-12-14 13:14:19,982 - INFO - pages.inventory_page - Waiting for problem image to be visible
+2025-12-14 13:14:20,374 - INFO - keywords.keywords_login - Problem user image validated
+2025-12-14 13:14:20,385 - INFO - Test_Saucedemo_validation -  Running Test For User: error_user
+2025-12-14 13:14:20,386 - INFO - keywords.keyword_step_runner - Step 1: Executing keyword 'open_url' with value 'config.base_url'
+2025-12-14 13:14:20,386 - INFO - pages.login_page - Navigating to URL: config.base_url
+2025-12-14 13:14:20,387 - INFO - pages.base_page - Navigating to URL: https://www.saucedemo.com/
+2025-12-14 13:14:20,440 - INFO - pages.base_page - Waiting for URL to be: https://www.saucedemo.com/
+2025-12-14 13:14:20,447 - INFO - keywords.keywords_login - Navigated to webpage
+2025-12-14 13:14:20,448 - INFO - keywords.keyword_step_runner - Step 2: Executing keyword 'enter_username' with value 'error_user'
+2025-12-14 13:14:20,449 - INFO - pages.login_page - Typing username: error_user
+2025-12-14 13:14:20,568 - INFO - pages.base_page - Text entry successful
+2025-12-14 13:14:20,569 - INFO - keywords.keywords_login - Entered username: error_user
+2025-12-14 13:14:20,570 - INFO - keywords.keyword_step_runner - Step 3: Executing keyword 'enter_password' with value 'secret_sauce'
+2025-12-14 13:14:20,570 - INFO - pages.login_page - Typing password
+2025-12-14 13:14:20,669 - INFO - pages.base_page - Text entry successful
+2025-12-14 13:14:20,670 - INFO - keywords.keywords_login - Entered password
+2025-12-14 13:14:20,670 - INFO - keywords.keyword_step_runner - Step 4: Executing keyword 'click_login' with value ''
+2025-12-14 13:14:20,670 - INFO - pages.login_page - Clicking Login button
+2025-12-14 13:14:20,860 - INFO - pages.base_page - Click successful
+2025-12-14 13:14:20,861 - INFO - keywords.keywords_login - Clicked login button
+2025-12-14 13:14:20,862 - INFO - keywords.keyword_step_runner - Step 5: Executing keyword 'verify_login_valid' with value 'success'
+2025-12-14 13:14:20,872 - INFO - pages.base_page - Waiting for URL to be: https://www.saucedemo.com/inventory.html
+2025-12-14 13:14:21,263 - INFO - pages.base_page - Fetching page title
+2025-12-14 13:14:21,271 - INFO - keywords.keywords_login - page title validated for success Swag Labs,gotProducts
+2025-12-14 13:14:21,271 - INFO - pages.base_page - Fetching current URL
+2025-12-14 13:14:21,276 - INFO - keywords.keywords_login - page url validated for success
+2025-12-14 13:14:21,315 - INFO - Test_Saucedemo_validation -  Running Test For User: visual_user
+2025-12-14 13:14:21,316 - INFO - keywords.keyword_step_runner - Step 1: Executing keyword 'open_url' with value 'config.base_url'
+2025-12-14 13:14:21,316 - INFO - pages.login_page - Navigating to URL: config.base_url
+2025-12-14 13:14:21,316 - INFO - pages.base_page - Navigating to URL: https://www.saucedemo.com/
+2025-12-14 13:14:21,362 - INFO - pages.base_page - Waiting for URL to be: https://www.saucedemo.com/
+2025-12-14 13:14:21,372 - INFO - keywords.keywords_login - Navigated to webpage
+2025-12-14 13:14:21,372 - INFO - keywords.keyword_step_runner - Step 2: Executing keyword 'enter_username' with value 'visual_user'
+2025-12-14 13:14:21,372 - INFO - pages.login_page - Typing username: visual_user
+2025-12-14 13:14:21,490 - INFO - pages.base_page - Text entry successful
+2025-12-14 13:14:21,491 - INFO - keywords.keywords_login - Entered username: visual_user
+2025-12-14 13:14:21,491 - INFO - keywords.keyword_step_runner - Step 3: Executing keyword 'enter_password' with value 'secret_sauce'
+2025-12-14 13:14:21,491 - INFO - pages.login_page - Typing password
+2025-12-14 13:14:21,600 - INFO - pages.base_page - Text entry successful
+2025-12-14 13:14:21,601 - INFO - keywords.keywords_login - Entered password
+2025-12-14 13:14:21,601 - INFO - keywords.keyword_step_runner - Step 4: Executing keyword 'click_login' with value ''
+2025-12-14 13:14:21,601 - INFO - pages.login_page - Clicking Login button
+2025-12-14 13:14:21,702 - INFO - pages.base_page - Click successful
+2025-12-14 13:14:21,703 - INFO - keywords.keywords_login - Clicked login button
+2025-12-14 13:14:21,704 - INFO - keywords.keyword_step_runner - Step 5: Executing keyword 'verify_login_valid' with value 'value_mismatch'
+2025-12-14 13:14:21,714 - INFO - pages.base_page - Waiting for URL to be: https://www.saucedemo.com/inventory.html
+2025-12-14 13:14:21,722 - INFO - pages.inventory_page - Fetching product price from inventory
+2025-12-14 13:14:21,722 - INFO - pages.base_page - Checking presence of element: ('css selector', 'div.inventory_item_price')
+2025-12-14 13:14:21,752 - INFO - pages.inventory_page - Waiting for problem image to be visible
+2025-12-14 13:14:22,156 - INFO - keywords.keywords_login - Value mismatch validated
+2025-12-14 13:14:22,187 - INFO - Test_Saucedemo_validation -  Running Test For User: poornima
+2025-12-14 13:14:22,187 - INFO - keywords.keyword_step_runner - Step 1: Executing keyword 'open_url' with value 'config.base_url'
+2025-12-14 13:14:22,188 - INFO - pages.login_page - Navigating to URL: config.base_url
+2025-12-14 13:14:22,189 - INFO - pages.base_page - Navigating to URL: https://www.saucedemo.com/
+2025-12-14 13:14:22,239 - INFO - pages.base_page - Waiting for URL to be: https://www.saucedemo.com/
+2025-12-14 13:14:22,246 - INFO - keywords.keywords_login - Navigated to webpage
+2025-12-14 13:14:22,247 - INFO - keywords.keyword_step_runner - Step 2: Executing keyword 'enter_username' with value 'poornima'
+2025-12-14 13:14:22,249 - INFO - pages.login_page - Typing username: poornima
+2025-12-14 13:14:22,375 - INFO - pages.base_page - Text entry successful
+2025-12-14 13:14:22,375 - INFO - keywords.keywords_login - Entered username: poornima
+2025-12-14 13:14:22,376 - INFO - keywords.keyword_step_runner - Step 3: Executing keyword 'enter_password' with value 'secret_sauce'
+2025-12-14 13:14:22,376 - INFO - pages.login_page - Typing password
+2025-12-14 13:14:22,480 - INFO - pages.base_page - Text entry successful
+2025-12-14 13:14:22,480 - INFO - keywords.keywords_login - Entered password
+2025-12-14 13:14:22,480 - INFO - keywords.keyword_step_runner - Step 4: Executing keyword 'click_login' with value ''
+2025-12-14 13:14:22,481 - INFO - pages.login_page - Clicking Login button
+2025-12-14 13:14:22,575 - INFO - pages.base_page - Click successful
+2025-12-14 13:14:22,576 - INFO - keywords.keywords_login - Clicked login button
+2025-12-14 13:14:22,576 - INFO - keywords.keyword_step_runner - Step 5: Executing keyword 'verify_login_invalid' with value 'Epic sadface: Username and password do not match any user in this service'
+2025-12-14 13:14:22,881 - INFO - keywords.keywords_login - Invalid username validated successfully
+2025-12-14 13:14:22,902 - INFO - Test_Saucedemo_validation -  Running Test For User: standard_user
+2025-12-14 13:14:22,902 - INFO - keywords.keyword_step_runner - Step 1: Executing keyword 'open_url' with value 'config.base_url'
+2025-12-14 13:14:22,903 - INFO - pages.login_page - Navigating to URL: config.base_url
+2025-12-14 13:14:22,903 - INFO - pages.base_page - Navigating to URL: https://www.saucedemo.com/
+2025-12-14 13:14:22,951 - INFO - pages.base_page - Waiting for URL to be: https://www.saucedemo.com/
+2025-12-14 13:14:22,957 - INFO - keywords.keywords_login - Navigated to webpage
+2025-12-14 13:14:22,957 - INFO - keywords.keyword_step_runner - Step 2: Executing keyword 'enter_username' with value 'standard_user'
+2025-12-14 13:14:22,958 - INFO - pages.login_page - Typing username: standard_user
+2025-12-14 13:14:23,067 - INFO - pages.base_page - Text entry successful
+2025-12-14 13:14:23,067 - INFO - keywords.keywords_login - Entered username: standard_user
+2025-12-14 13:14:23,068 - INFO - keywords.keyword_step_runner - Step 3: Executing keyword 'enter_password' with value 'secret'
+2025-12-14 13:14:23,068 - INFO - pages.login_page - Typing password
+2025-12-14 13:14:23,173 - INFO - pages.base_page - Text entry successful
+2025-12-14 13:14:23,174 - INFO - keywords.keywords_login - Entered password
+2025-12-14 13:14:23,174 - INFO - keywords.keyword_step_runner - Step 4: Executing keyword 'click_login' with value ''
+2025-12-14 13:14:23,174 - INFO - pages.login_page - Clicking Login button
+2025-12-14 13:14:23,270 - INFO - pages.base_page - Click successful
+2025-12-14 13:14:23,271 - INFO - keywords.keywords_login - Clicked login button
+2025-12-14 13:14:23,271 - INFO - keywords.keyword_step_runner - Step 5: Executing keyword 'verify_login_invalid' with value 'Epic sadface: Username and password do not match any user in this service'
+2025-12-14 13:14:23,579 - INFO - keywords.keywords_login - Invalid username validated successfully
+2025-12-14 13:14:23,592 - INFO - Test_Saucedemo_validation -  Running Test For User: standard
+2025-12-14 13:14:23,592 - INFO - keywords.keyword_step_runner - Step 1: Executing keyword 'open_url' with value 'config.base_url'
+2025-12-14 13:14:23,593 - INFO - pages.login_page - Navigating to URL: config.base_url
+2025-12-14 13:14:23,593 - INFO - pages.base_page - Navigating to URL: https://www.saucedemo.com/
+2025-12-14 13:14:23,638 - INFO - pages.base_page - Waiting for URL to be: https://www.saucedemo.com/
+2025-12-14 13:14:23,645 - INFO - keywords.keywords_login - Navigated to webpage
+2025-12-14 13:14:23,645 - INFO - keywords.keyword_step_runner - Step 2: Executing keyword 'enter_username' with value 'standard'
+2025-12-14 13:14:23,646 - INFO - pages.login_page - Typing username: standard
+2025-12-14 13:14:23,745 - INFO - pages.base_page - Text entry successful
+2025-12-14 13:14:23,745 - INFO - keywords.keywords_login - Entered username: standard
+2025-12-14 13:14:23,746 - INFO - keywords.keyword_step_runner - Step 3: Executing keyword 'enter_password' with value 'secret'
+2025-12-14 13:14:23,746 - INFO - pages.login_page - Typing password
+2025-12-14 13:14:23,839 - INFO - pages.base_page - Text entry successful
+2025-12-14 13:14:23,840 - INFO - keywords.keywords_login - Entered password
+2025-12-14 13:14:23,840 - INFO - keywords.keyword_step_runner - Step 4: Executing keyword 'click_login' with value ''
+2025-12-14 13:14:23,840 - INFO - pages.login_page - Clicking Login button
+2025-12-14 13:14:23,921 - INFO - pages.base_page - Click successful
+2025-12-14 13:14:23,922 - INFO - keywords.keywords_login - Clicked login button
+2025-12-14 13:14:23,922 - INFO - keywords.keyword_step_runner - Step 5: Executing keyword 'verify_login_invalid' with value 'Epic sadface: Username and password do not match any user in this service'
+2025-12-14 13:14:24,285 - INFO - keywords.keywords_login - Invalid username validated successfully
+2025-12-14 13:14:24,305 - INFO - Test_Saucedemo_validation -  Running Test For User: 
+2025-12-14 13:14:24,305 - INFO - keywords.keyword_step_runner - Step 1: Executing keyword 'open_url' with value 'config.base_url'
+2025-12-14 13:14:24,306 - INFO - pages.login_page - Navigating to URL: config.base_url
+2025-12-14 13:14:24,306 - INFO - pages.base_page - Navigating to URL: https://www.saucedemo.com/
+2025-12-14 13:14:24,355 - INFO - pages.base_page - Waiting for URL to be: https://www.saucedemo.com/
+2025-12-14 13:14:24,361 - INFO - keywords.keywords_login - Navigated to webpage
+2025-12-14 13:14:24,362 - INFO - keywords.keyword_step_runner - Step 2: Executing keyword 'enter_username' with value ''
+2025-12-14 13:14:24,362 - INFO - pages.login_page - Typing username: 
+2025-12-14 13:14:24,449 - INFO - pages.base_page - Text entry successful
+2025-12-14 13:14:24,449 - INFO - keywords.keywords_login - Entered username: 
+2025-12-14 13:14:24,450 - INFO - keywords.keyword_step_runner - Step 3: Executing keyword 'enter_password' with value ''
+2025-12-14 13:14:24,450 - INFO - pages.login_page - Typing password
+2025-12-14 13:14:24,520 - INFO - pages.base_page - Text entry successful
+2025-12-14 13:14:24,520 - INFO - keywords.keywords_login - Entered password
+2025-12-14 13:14:24,521 - INFO - keywords.keyword_step_runner - Step 4: Executing keyword 'click_login' with value ''
+2025-12-14 13:14:24,521 - INFO - pages.login_page - Clicking Login button
+2025-12-14 13:14:24,591 - INFO - pages.base_page - Click successful
+2025-12-14 13:14:24,592 - INFO - keywords.keywords_login - Clicked login button
+2025-12-14 13:14:24,592 - INFO - keywords.keyword_step_runner - Step 5: Executing keyword 'verify_login_invalid' with value 'Epic sadface: Username is required'
+2025-12-14 13:14:24,871 - INFO - keywords.keywords_login - Invalid username validated successfully
+2025-12-14 13:14:24,889 - INFO - Test_Saucedemo_validation -  Running Test For User: standard_user
+2025-12-14 13:14:24,890 - INFO - keywords.keyword_step_runner - Step 1: Executing keyword 'open_url' with value 'config.base_url'
+2025-12-14 13:14:24,890 - INFO - pages.login_page - Navigating to URL: config.base_url
+2025-12-14 13:14:24,890 - INFO - pages.base_page - Navigating to URL: https://www.saucedemo.com/
+2025-12-14 13:14:24,946 - INFO - pages.base_page - Waiting for URL to be: https://www.saucedemo.com/
+2025-12-14 13:14:24,956 - INFO - keywords.keywords_login - Navigated to webpage
+2025-12-14 13:14:24,956 - INFO - keywords.keyword_step_runner - Step 2: Executing keyword 'enter_username' with value 'standard_user'
+2025-12-14 13:14:24,957 - INFO - pages.login_page - Typing username: standard_user
+2025-12-14 13:14:25,092 - INFO - pages.base_page - Text entry successful
+2025-12-14 13:14:25,092 - INFO - keywords.keywords_login - Entered username: standard_user
+2025-12-14 13:14:25,094 - INFO - keywords.keyword_step_runner - Step 3: Executing keyword 'enter_password' with value ''
+2025-12-14 13:14:25,094 - INFO - pages.login_page - Typing password
+2025-12-14 13:14:25,189 - INFO - pages.base_page - Text entry successful
+2025-12-14 13:14:25,189 - INFO - keywords.keywords_login - Entered password
+2025-12-14 13:14:25,190 - INFO - keywords.keyword_step_runner - Step 4: Executing keyword 'click_login' with value ''
+2025-12-14 13:14:25,190 - INFO - pages.login_page - Clicking Login button
+2025-12-14 13:14:25,280 - INFO - pages.base_page - Click successful
+2025-12-14 13:14:25,281 - INFO - keywords.keywords_login - Clicked login button
+2025-12-14 13:14:25,281 - INFO - keywords.keyword_step_runner - Step 5: Executing keyword 'verify_login_invalid' with value 'Epic sadface: Password is required'
+2025-12-14 13:14:25,638 - INFO - keywords.keywords_login - Invalid username validated successfully
+2025-12-14 13:14:25,661 - INFO - Test_Saucedemo_validation -  Running Test For User: 
+2025-12-14 13:14:25,662 - INFO - keywords.keyword_step_runner - Step 1: Executing keyword 'open_url' with value 'config.base_url'
+2025-12-14 13:14:25,663 - INFO - pages.login_page - Navigating to URL: config.base_url
+2025-12-14 13:14:25,663 - INFO - pages.base_page - Navigating to URL: https://www.saucedemo.com/
+2025-12-14 13:14:25,746 - INFO - pages.base_page - Waiting for URL to be: https://www.saucedemo.com/
+2025-12-14 13:14:25,755 - INFO - keywords.keywords_login - Navigated to webpage
+2025-12-14 13:14:25,755 - INFO - keywords.keyword_step_runner - Step 2: Executing keyword 'enter_username' with value ''
+2025-12-14 13:14:25,756 - INFO - pages.login_page - Typing username: 
+2025-12-14 13:14:25,899 - INFO - pages.base_page - Text entry successful
+2025-12-14 13:14:25,900 - INFO - keywords.keywords_login - Entered username: 
+2025-12-14 13:14:25,900 - INFO - keywords.keyword_step_runner - Step 3: Executing keyword 'enter_password' with value 'secret_sauce'
+2025-12-14 13:14:25,901 - INFO - pages.login_page - Typing password
+2025-12-14 13:14:26,071 - INFO - pages.base_page - Text entry successful
+2025-12-14 13:14:26,071 - INFO - keywords.keywords_login - Entered password
+2025-12-14 13:14:26,072 - INFO - keywords.keyword_step_runner - Step 4: Executing keyword 'click_login' with value ''
+2025-12-14 13:14:26,073 - INFO - pages.login_page - Clicking Login button
+2025-12-14 13:14:26,179 - INFO - pages.base_page - Click successful
+2025-12-14 13:14:26,180 - INFO - keywords.keywords_login - Clicked login button
+2025-12-14 13:14:26,180 - INFO - keywords.keyword_step_runner - Step 5: Executing keyword 'verify_login_invalid' with value 'Epic sadface: Username is required'
+2025-12-14 13:14:26,504 - INFO - keywords.keywords_login - Invalid username validated successfully
+2025-12-14 13:14:26,553 - INFO - Test_Saucedemo_validation -  Running TC03–TC10 Flow Test For User: standard_user
+2025-12-14 13:14:26,553 - INFO - keywords.keyword_step_runner - Step 1: Executing keyword 'open_url' with value 'config.base_url'
+2025-12-14 13:14:26,554 - INFO - pages.login_page - Navigating to URL: config.base_url
+2025-12-14 13:14:26,555 - INFO - pages.base_page - Navigating to URL: https://www.saucedemo.com/
+2025-12-14 13:14:26,626 - INFO - pages.base_page - Waiting for URL to be: https://www.saucedemo.com/
+2025-12-14 13:14:26,642 - INFO - keywords.keywords_login - Navigated to webpage
+2025-12-14 13:14:26,642 - INFO - keywords.keyword_step_runner - Step 2: Executing keyword 'enter_username' with value 'standard_user'
+2025-12-14 13:14:26,643 - INFO - pages.login_page - Typing username: standard_user
+2025-12-14 13:14:26,802 - INFO - pages.base_page - Text entry successful
+2025-12-14 13:14:26,803 - INFO - keywords.keywords_login - Entered username: standard_user
+2025-12-14 13:14:26,804 - INFO - keywords.keyword_step_runner - Step 3: Executing keyword 'enter_password' with value 'secret_sauce'
+2025-12-14 13:14:26,804 - INFO - pages.login_page - Typing password
+2025-12-14 13:14:26,956 - INFO - pages.base_page - Text entry successful
+2025-12-14 13:14:26,956 - INFO - keywords.keywords_login - Entered password
+2025-12-14 13:14:26,956 - INFO - keywords.keyword_step_runner - Step 4: Executing keyword 'click_login' with value ''
+2025-12-14 13:14:26,957 - INFO - pages.login_page - Clicking Login button
+2025-12-14 13:14:27,084 - INFO - pages.base_page - Click successful
+2025-12-14 13:14:27,085 - INFO - keywords.keywords_login - Clicked login button
+2025-12-14 13:14:27,086 - INFO - keywords.keyword_step_runner - Step 5: Executing keyword 'verify_cart_icon' with value ''
+2025-12-14 13:14:27,091 - INFO - keywords.keywords_inventory - Verifying cart icon after login
+2025-12-14 13:14:27,510 - INFO - pages.inventory_page - Clicking Cart icon
+2025-12-14 13:14:27,641 - INFO - pages.base_page - Click successful
+2025-12-14 13:14:27,642 - INFO - pages.base_page - Fetching current URL
+2025-12-14 13:14:27,655 - INFO - pages.base_page - Fetching current URL
+2025-12-14 13:14:27,675 - INFO - keywords.keywords_inventory - Cart icon validated successfully.
+2025-12-14 13:14:27,690 - INFO - keywords.keyword_step_runner - Step 6: Executing keyword 'select_sort_option' with value 'lohi'
+2025-12-14 13:14:27,895 - INFO - keywords.keywords_inventory - Successfully selected sort option: lohi
+2025-12-14 13:14:28,223 - INFO - keywords.keyword_step_runner - Step 7: Executing keyword 'verify_sorting' with value 'lohi'
+2025-12-14 13:14:28,740 - INFO - keywords.keywords_inventory - Sorting Low->High verified
+2025-12-14 13:14:28,741 - INFO - keywords.keyword_step_runner - Step 8: Executing keyword 'select_sort_option' with value 'za'
+2025-12-14 13:14:28,839 - INFO - keywords.keywords_inventory - Successfully selected sort option: za
+2025-12-14 13:14:29,187 - INFO - keywords.keyword_step_runner - Step 9: Executing keyword 'verify_sorting' with value 'ztoa'
+2025-12-14 13:14:29,755 - INFO - keywords.keywords_inventory - Sorting Z->A verified
+2025-12-14 13:14:29,755 - INFO - keywords.keyword_step_runner - Step 10: Executing keyword 'select_sort_option' with value 'hilo'
+2025-12-14 13:14:29,858 - INFO - keywords.keywords_inventory - Successfully selected sort option: hilo
+2025-12-14 13:14:30,174 - INFO - keywords.keyword_step_runner - Step 11: Executing keyword 'verify_sorting' with value 'hilo'
+2025-12-14 13:14:30,710 - INFO - keywords.keywords_inventory - Sorting High->Low verified
+2025-12-14 13:14:30,711 - INFO - keywords.keyword_step_runner - Step 12: Executing keyword 'select_sort_option' with value 'az'
+2025-12-14 13:14:30,853 - INFO - keywords.keywords_inventory - Successfully selected sort option: az
+2025-12-14 13:14:31,227 - INFO - keywords.keyword_step_runner - Step 13: Executing keyword 'verify_sorting' with value 'atoz'
+2025-12-14 13:14:31,784 - INFO - keywords.keywords_inventory - Sorting A->Z verified
+2025-12-14 13:14:31,784 - INFO - keywords.keyword_step_runner - Step 14: Executing keyword 'click_menu' with value ''
+2025-12-14 13:14:31,785 - INFO - keywords.keywords_inventory - Clicking menu button
+2025-12-14 13:14:31,911 - INFO - pages.base_page - Click successful
+2025-12-14 13:14:31,912 - INFO - keywords.keyword_step_runner - Step 15: Executing keyword 'random_select_products' with value '4'
+2025-12-14 13:14:31,916 - INFO - keywords.keywords_inventory - Selecting 4 random products
+2025-12-14 13:14:32,008 - INFO - pages.inventory_page - Product Sauce Labs Backpack | 29.99
+2025-12-14 13:14:32,065 - INFO - pages.inventory_page - Product Sauce Labs Bike Light | 9.99
+2025-12-14 13:14:32,124 - INFO - pages.inventory_page - Product Sauce Labs Bolt T-Shirt | 15.99
+2025-12-14 13:14:32,179 - INFO - pages.inventory_page - Product Sauce Labs Fleece Jacket | 49.99
+2025-12-14 13:14:32,235 - INFO - pages.inventory_page - Product Sauce Labs Onesie | 7.99
+2025-12-14 13:14:32,291 - INFO - pages.inventory_page - Product Test.allTheThings() T-Shirt (Red) | 15.99
+2025-12-14 13:14:32,291 - INFO - pages.inventory_page - Randomly selected 4 products
+2025-12-14 13:14:32,292 - INFO - keywords.keywords_inventory - 
+ Randomly Selected Products
+2025-12-14 13:14:32,667 - INFO - keywords.keywords_inventory - Product: Sauce Labs Fleece Jacket | Price: 49.99
+2025-12-14 13:14:32,670 - INFO - keywords.keywords_inventory - Product: Sauce Labs Onesie | Price: 7.99
+2025-12-14 13:14:32,674 - INFO - keywords.keywords_inventory - Product: Sauce Labs Bolt T-Shirt | Price: 15.99
+2025-12-14 13:14:32,678 - INFO - keywords.keywords_inventory - Product: Sauce Labs Backpack | Price: 29.99
+2025-12-14 13:14:32,683 - INFO - keywords.keywords_inventory - Random selection test passed successfully.
+2025-12-14 13:14:32,683 - INFO - keywords.keyword_step_runner - Step 16: Executing keyword 'add_selected_to_cart' with value ''
+2025-12-14 13:14:32,690 - INFO - keywords.keywords_inventory - Adding selected products to cart
+2025-12-14 13:14:32,881 - INFO - pages.inventory_page - product added to cart Sauce Labs Fleece Jacket
+2025-12-14 13:14:33,228 - INFO - keywords.keywords_inventory - Added to cart: Sauce Labs Fleece Jacket
+2025-12-14 13:14:33,440 - INFO - pages.inventory_page - product added to cart Sauce Labs Onesie
+2025-12-14 13:14:33,838 - INFO - keywords.keywords_inventory - Added to cart: Sauce Labs Onesie
+2025-12-14 13:14:34,070 - INFO - pages.inventory_page - product added to cart Sauce Labs Bolt T-Shirt
+2025-12-14 13:14:34,441 - INFO - keywords.keywords_inventory - Added to cart: Sauce Labs Bolt T-Shirt
+2025-12-14 13:14:34,589 - INFO - pages.inventory_page - product added to cart Sauce Labs Backpack
+2025-12-14 13:14:34,956 - INFO - keywords.keywords_inventory - Added to cart: Sauce Labs Backpack
+2025-12-14 13:14:34,966 - INFO - keywords.keyword_step_runner - Step 17: Executing keyword 'verify_cart_count' with value '4'
+2025-12-14 13:14:35,034 - INFO - keywords.keywords_inventory - Cart badge displayed count = 4
+2025-12-14 13:14:35,431 - INFO - keywords.keywords_inventory - Cart count verified -> 4
+2025-12-14 13:14:35,431 - INFO - keywords.keyword_step_runner - Step 18: Executing keyword 'reset_app_state' with value ''
+2025-12-14 13:14:35,432 - INFO - pages.inventory_page - Resetting app state
+2025-12-14 13:14:35,590 - INFO - pages.base_page - Click successful
+2025-12-14 13:14:35,590 - INFO - keywords.keywords_inventory - Reset App State clicked
+2025-12-14 13:14:35,590 - INFO - keywords.keyword_step_runner - Step 19: Executing keyword 'verify_cart_empty' with value ''
+2025-12-14 13:15:07,107 - INFO - keywords.keywords_inventory - Cart empty verification passed
+2025-12-14 13:15:07,108 - INFO - keywords.keyword_step_runner - Step 20: Executing keyword 'verify_products_reset' with value ''
+2025-12-14 13:15:07,373 - INFO - keywords.keywords_inventory - All products reset to default state
+2025-12-14 13:15:07,373 - INFO - keywords.keyword_step_runner - Step 21: Executing keyword 'random_select_products' with value '4'
+2025-12-14 13:15:07,378 - INFO - keywords.keywords_inventory - Selecting 4 random products
+2025-12-14 13:15:07,442 - INFO - pages.inventory_page - Product Sauce Labs Backpack | 29.99
+2025-12-14 13:15:07,492 - INFO - pages.inventory_page - Product Sauce Labs Bike Light | 9.99
+2025-12-14 13:15:07,544 - INFO - pages.inventory_page - Product Sauce Labs Bolt T-Shirt | 15.99
+2025-12-14 13:15:07,604 - INFO - pages.inventory_page - Product Sauce Labs Fleece Jacket | 49.99
+2025-12-14 13:15:07,660 - INFO - pages.inventory_page - Product Sauce Labs Onesie | 7.99
+2025-12-14 13:15:07,720 - INFO - pages.inventory_page - Product Test.allTheThings() T-Shirt (Red) | 15.99
+2025-12-14 13:15:07,721 - INFO - pages.inventory_page - Randomly selected 4 products
+2025-12-14 13:15:07,721 - INFO - keywords.keywords_inventory - 
+ Randomly Selected Products
+2025-12-14 13:15:08,046 - INFO - keywords.keywords_inventory - Product: Sauce Labs Bolt T-Shirt | Price: 15.99
+2025-12-14 13:15:08,050 - INFO - keywords.keywords_inventory - Product: Sauce Labs Bike Light | Price: 9.99
+2025-12-14 13:15:08,060 - INFO - keywords.keywords_inventory - Product: Sauce Labs Onesie | Price: 7.99
+2025-12-14 13:15:08,066 - INFO - keywords.keywords_inventory - Product: Sauce Labs Backpack | Price: 29.99
+2025-12-14 13:15:08,071 - INFO - keywords.keywords_inventory - Random selection test passed successfully.
+2025-12-14 13:15:08,072 - INFO - keywords.keyword_step_runner - Step 22: Executing keyword 'add_selected_to_cart' with value ''
+2025-12-14 13:15:08,076 - INFO - keywords.keywords_inventory - Adding selected products to cart
+2025-12-14 13:15:08,243 - INFO - pages.inventory_page - product added to cart Sauce Labs Bolt T-Shirt
+2025-12-14 13:15:08,714 - INFO - keywords.keywords_inventory - Added to cart: Sauce Labs Bolt T-Shirt
+2025-12-14 13:15:08,838 - INFO - pages.inventory_page - product added to cart Sauce Labs Bike Light
+2025-12-14 13:15:09,173 - INFO - keywords.keywords_inventory - Added to cart: Sauce Labs Bike Light
+2025-12-14 13:15:09,567 - INFO - pages.inventory_page - product added to cart Sauce Labs Onesie
+2025-12-14 13:15:09,946 - INFO - keywords.keywords_inventory - Added to cart: Sauce Labs Onesie
+2025-12-14 13:15:10,041 - INFO - pages.inventory_page - product added to cart Sauce Labs Backpack
+2025-12-14 13:15:10,411 - INFO - keywords.keywords_inventory - Added to cart: Sauce Labs Backpack
+2025-12-14 13:15:10,415 - INFO - keywords.keyword_step_runner - Step 23: Executing keyword 'verify_cart_count' with value '4'
+2025-12-14 13:15:10,454 - INFO - keywords.keywords_inventory - Cart badge displayed count = 4
+2025-12-14 13:15:10,902 - INFO - keywords.keywords_inventory - Cart count verified -> 4
+2025-12-14 13:15:10,903 - INFO - keywords.keyword_step_runner - Step 24: Executing keyword 'open_cart_page' with value ''
+2025-12-14 13:15:10,903 - INFO - pages.cart_page - Clicking cart icon to open cart page
+2025-12-14 13:15:11,094 - INFO - pages.base_page - Click successful
+2025-12-14 13:15:11,098 - INFO - keywords.keywords_cart - Opened cart page
+2025-12-14 13:15:11,100 - INFO - keywords.keyword_step_runner - Step 25: Executing keyword 'validate_cart_items' with value ''
+2025-12-14 13:15:11,119 - INFO - keywords.keywords_cart - Validating cart items against selected products
+2025-12-14 13:15:11,125 - INFO - pages.cart_page - Reading cart items
+2025-12-14 13:15:11,240 - INFO - pages.cart_page - Cart Item: Sauce Labs Bolt T-Shirt | Price: 15.99
+2025-12-14 13:15:11,300 - INFO - pages.cart_page - Cart Item: Sauce Labs Bike Light | Price: 9.99
+2025-12-14 13:15:11,424 - INFO - pages.cart_page - Cart Item: Sauce Labs Onesie | Price: 7.99
+2025-12-14 13:15:11,499 - INFO - pages.cart_page - Cart Item: Sauce Labs Backpack | Price: 29.99
+2025-12-14 13:15:11,499 - INFO - pages.cart_page - Total cart items found: 4
+2025-12-14 13:15:11,500 - INFO - keywords.keywords_cart - Product: Sauce Labs Bolt T-Shirt | Price: 15.99
+2025-12-14 13:15:11,500 - INFO - keywords.keywords_cart - Product: Sauce Labs Bike Light | Price: 9.99
+2025-12-14 13:15:11,500 - INFO - keywords.keywords_cart - Product: Sauce Labs Onesie | Price: 7.99
+2025-12-14 13:15:11,501 - INFO - keywords.keywords_cart - Product: Sauce Labs Backpack | Price: 29.99
+2025-12-14 13:15:11,803 - INFO - keywords.keywords_cart - Cart items validated successfully
+2025-12-14 13:15:11,803 - INFO - keywords.keyword_step_runner - Step 26: Executing keyword 'checkout_step_one' with value ''
+2025-12-14 13:15:11,803 - INFO - keywords.keywords_checkout - Starting checkout step one
+2025-12-14 13:15:11,804 - INFO - pages.checkout_page - Clicking Checkout button
+2025-12-14 13:15:11,962 - INFO - pages.base_page - Click successful
+2025-12-14 13:15:12,089 - INFO - pages.base_page - Text entry successful
+2025-12-14 13:15:12,189 - INFO - pages.base_page - Text entry successful
+2025-12-14 13:15:12,284 - INFO - pages.base_page - Text entry successful
+2025-12-14 13:15:12,284 - INFO - pages.checkout_page - Clicking Continue button
+2025-12-14 13:15:12,394 - INFO - pages.base_page - Click successful
+2025-12-14 13:15:12,394 - INFO - keywords.keywords_checkout - Checkout step one completed successfully
+2025-12-14 13:15:12,395 - INFO - keywords.keyword_step_runner - Step 27: Executing keyword 'validate_overview_page' with value ''
+2025-12-14 13:15:12,401 - INFO - keywords.keywords_checkout - Fetching items from overview page
+2025-12-14 13:15:12,401 - INFO - pages.checkout_page - Reading overview page products
+2025-12-14 13:15:12,467 - INFO - pages.checkout_page - Overview Item Sauce Labs Bolt T-Shirt | Price: 15.99
+2025-12-14 13:15:12,531 - INFO - pages.checkout_page - Overview Item Sauce Labs Bike Light | Price: 9.99
+2025-12-14 13:15:12,586 - INFO - pages.checkout_page - Overview Item Sauce Labs Onesie | Price: 7.99
+2025-12-14 13:15:12,639 - INFO - pages.checkout_page - Overview Item Sauce Labs Backpack | Price: 29.99
+2025-12-14 13:15:12,639 - INFO - pages.checkout_page - Total overview items found: 4
+2025-12-14 13:15:12,639 - INFO - keywords.keywords_checkout - 
+ VALIDATING OVERVIEW PAGE ITEMS 
+2025-12-14 13:15:12,640 - INFO - keywords.keywords_checkout - 
+Overview Page Items:
+2025-12-14 13:15:12,640 - INFO - keywords.keywords_checkout -   ->Sauce Labs Bolt T-Shirt | 15.99
+2025-12-14 13:15:12,640 - INFO - keywords.keywords_checkout -   ->Sauce Labs Bike Light | 9.99
+2025-12-14 13:15:12,640 - INFO - keywords.keywords_checkout -   ->Sauce Labs Onesie | 7.99
+2025-12-14 13:15:12,641 - INFO - keywords.keywords_checkout -   ->Sauce Labs Backpack | 29.99
+2025-12-14 13:15:12,641 - INFO - keywords.keywords_checkout - 
+Comparing item 1:
+2025-12-14 13:15:12,641 - INFO - keywords.keywords_checkout - Selected : Sauce Labs Bolt T-Shirt | 15.99
+2025-12-14 13:15:12,641 - INFO - keywords.keywords_checkout - Overview : Sauce Labs Bolt T-Shirt | 15.99
+2025-12-14 13:15:12,658 - INFO - keywords.keywords_checkout - 
+Comparing item 2:
+2025-12-14 13:15:12,658 - INFO - keywords.keywords_checkout - Selected : Sauce Labs Bike Light | 9.99
+2025-12-14 13:15:12,659 - INFO - keywords.keywords_checkout - Overview : Sauce Labs Bike Light | 9.99
+2025-12-14 13:15:12,669 - INFO - keywords.keywords_checkout - 
+Comparing item 3:
+2025-12-14 13:15:12,670 - INFO - keywords.keywords_checkout - Selected : Sauce Labs Onesie | 7.99
+2025-12-14 13:15:12,670 - INFO - keywords.keywords_checkout - Overview : Sauce Labs Onesie | 7.99
+2025-12-14 13:15:12,681 - INFO - keywords.keywords_checkout - 
+Comparing item 4:
+2025-12-14 13:15:12,682 - INFO - keywords.keywords_checkout - Selected : Sauce Labs Backpack | 29.99
+2025-12-14 13:15:12,682 - INFO - keywords.keywords_checkout - Overview : Sauce Labs Backpack | 29.99
+2025-12-14 13:15:12,986 - INFO - keywords.keywords_checkout - Order summary validated and screenshot saved at screenshot location:None
+2025-12-14 13:15:12,987 - INFO - pages.checkout_page - Fetching order summary values
+2025-12-14 13:15:13,113 - INFO - keywords.keywords_checkout - Overview page validated successfully
+2025-12-14 13:15:13,114 - INFO - keywords.keyword_step_runner - Step 28: Executing keyword 'finish_checkout' with value ''
+2025-12-14 13:15:13,114 - INFO - pages.checkout_page - Clicking Finish button
+2025-12-14 13:15:13,231 - INFO - pages.base_page - Click successful
+2025-12-14 13:15:13,507 - INFO - keywords.keywords_checkout - Checkout finished successfully
+2025-12-14 13:15:13,507 - INFO - keywords.keyword_step_runner - Step 29: Executing keyword 'validate_order_confirmation' with value ''
+2025-12-14 13:15:13,555 - INFO - keywords.keywords_checkout - Order successfully placed and confirmation validated.
+2025-12-14 13:15:13,559 - INFO - keywords.keyword_step_runner - Step 30: Executing keyword 'back_home' with value ''
+2025-12-14 13:15:13,560 - INFO - keywords.keywords_checkout - Navigating back to home page
+2025-12-14 13:15:13,560 - INFO - pages.checkout_page - Clicking Back Home button
+2025-12-14 13:15:13,663 - INFO - pages.base_page - Click successful
+2025-12-14 13:15:13,664 - INFO - keywords.keyword_step_runner - Step 31: Executing keyword 'click_menu' with value 'success'
+2025-12-14 13:15:13,664 - INFO - keywords.keywords_inventory - Clicking menu button
+2025-12-14 13:15:13,753 - INFO - pages.base_page - Click successful
+2025-12-14 13:15:13,753 - INFO - keywords.keyword_step_runner - Step 32: Executing keyword 'click_logout' with value ''
+2025-12-14 13:15:13,753 - INFO - keywords.keywords_inventory - Clicking Logout
+2025-12-14 13:15:13,754 - INFO - pages.inventory_page - Logging out user
+2025-12-14 13:15:14,485 - INFO - pages.base_page - Click successful
+2025-12-14 13:15:14,486 - INFO - keywords.keyword_step_runner - Step 33: Executing keyword 'verify_logout' with value ''
+2025-12-14 13:15:14,487 - INFO - keywords.keywords_inventory - Verifying logout URL
+2025-12-14 13:15:14,752 - INFO - pages.base_page - Fetching current URL
+2025-12-14 13:15:14,768 - INFO - pages.base_page - Fetching current URL
+2025-12-14 13:15:14,795 - INFO - keywords.keywords_inventory - Logout verified successfully
+2025-12-14 13:15:14,799 - INFO - conftest - ========== TEARDOWN: Closing Browser ==========
+2025-12-14 13:15:14,799 - INFO - root - Closing the browser

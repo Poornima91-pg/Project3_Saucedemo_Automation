@@ -1,0 +1,27 @@
+[32mINFO    [0m Test_Saucedemo_validation:Test_Saucedemo_validation.py:46  Running Test For User: error_user
+[32mINFO    [0m keywords.keyword_step_runner:keyword_step_runner.py:35 Step 1: Executing keyword 'open_url' with value 'config.base_url'
+[32mINFO    [0m pages.login_page:login_page.py:48 Navigating to URL: config.base_url
+[32mINFO    [0m pages.base_page:base_page.py:58 Navigating to URL: https://www.saucedemo.com/
+[32mINFO    [0m pages.base_page:base_page.py:90 Waiting for URL to be: https://www.saucedemo.com/
+[32mINFO    [0m keywords.keywords_login:keywords_login.py:32 Navigated to webpage
+[32mINFO    [0m keywords.keyword_step_runner:keyword_step_runner.py:35 Step 2: Executing keyword 'enter_username' with value 'error_user'
+[32mINFO    [0m pages.login_page:login_page.py:57 Typing username: error_user
+[32mINFO    [0m pages.base_page:base_page.py:51 Text entry successful
+[32mINFO    [0m keywords.keywords_login:keywords_login.py:40 Entered username: error_user
+[32mINFO    [0m keywords.keyword_step_runner:keyword_step_runner.py:35 Step 3: Executing keyword 'enter_password' with value 'secret_sauce'
+[32mINFO    [0m pages.login_page:login_page.py:65 Typing password
+[32mINFO    [0m pages.base_page:base_page.py:51 Text entry successful
+[32mINFO    [0m keywords.keywords_login:keywords_login.py:48 Entered password
+[32mINFO    [0m keywords.keyword_step_runner:keyword_step_runner.py:35 Step 4: Executing keyword 'click_login' with value ''
+[32mINFO    [0m pages.login_page:login_page.py:73 Clicking Login button
+[32mINFO    [0m pages.base_page:base_page.py:40 Click successful
+[32mINFO    [0m keywords.keywords_login:keywords_login.py:56 Clicked login button
+[32mINFO    [0m keywords.keyword_step_runner:keyword_step_runner.py:35 Step 5: Executing keyword 'verify_login_valid' with value 'success'
+[32mINFO    [0m pages.base_page:base_page.py:90 Waiting for URL to be: https://www.saucedemo.com/inventory.html
+[32mINFO    [0m pages.base_page:base_page.py:139 Capturing screenshot → TC01_Success_standard/error_user.png
+[32mINFO    [0m pages.inventory_page:inventory_page.py:74 Inventory page title → Products
+[32mINFO    [0m pages.base_page:base_page.py:81 Fetching page title
+[32mINFO    [0m keywords.keywords_login:keywords_login.py:81 page title validated for success Swag Labs,gotProducts
+[32mINFO    [0m pages.base_page:base_page.py:99 Fetching current URL
+[32mINFO    [0m keywords.keywords_login:keywords_login.py:83 page url validated for success
+[32mINFO    [0m pages.inventory_page:inventory_page.py:74 Inventory page title → Products

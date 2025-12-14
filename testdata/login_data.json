@@ -1,0 +1,66 @@
+{
+    "valid_users": [
+        {
+            "username": "standard_user",
+            "password": "secret_sauce",
+            "expected": "success"
+        },
+        {
+            "username": "locked_out_user",
+            "password": "secret_sauce",
+            "expected": "locked_out"
+        },
+        {
+            "username": "performance_glitch_user",
+            "password": "secret_sauce",
+            "expected": "slow_login"
+        },
+        {
+            "username": "problem_user",
+            "password": "secret_sauce",
+            "expected": "problem_image"
+        },
+        {
+            "username": "error_user",
+            "password": "secret_sauce",
+            "expected": "success"
+        },
+        {
+            "username": "visual_user",
+            "password": "secret_sauce",
+            "expected": "value_mismatch"
+        }
+    ],
+    "invalid_users": [
+        {
+            "username": "poornima",
+            "password": "secret_sauce",
+            "expected": "Epic sadface: Username and password do not match any user in this service"
+        },
+        {
+            "username": "standard_user",
+            "password": "secret",
+            "expected": "Epic sadface: Username and password do not match any user in this service"
+        },
+        {
+            "username": "standard",
+            "password": "secret",
+            "expected": "Epic sadface: Username and password do not match any user in this service"
+        },
+        {
+            "username": "",
+            "password": "",
+            "expected": "Epic sadface: Username is required"
+        },
+        {
+            "username": "standard_user",
+            "password": "",
+            "expected": "Epic sadface: Password is required"
+        },
+        {
+            "username": "",
+            "password": "secret_sauce",
+            "expected": "Epic sadface: Username is required"
+        }
+    ]
+}

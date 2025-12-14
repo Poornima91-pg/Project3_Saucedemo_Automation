@@ -1,0 +1,129 @@
+
+Testcase Name: TC_01_Validating_standard_user
+timestamp,testcase,keyword,item,expected,actual,status,message
+2025-12-14 13:14:13,TC01,verify_login_valid,page_url,Products,Products,PASS,success user validated
+
+Testcase Name: TC_01_Validating_standard_user
+timestamp,testcase,keyword,item,expected,actual,status,message
+2025-12-14 13:14:13,TC01,verify_login_valid,locked_out_message,"Epic sadface: Sorry, this user has been locked out.","Epic sadface: Sorry, this user has been locked out.",PASS,Locked out validated
+
+Testcase Name: TC_01_Validating_standard_user
+timestamp,testcase,keyword,item,expected,actual,status,message
+2025-12-14 13:14:19,TC01,verify_login_valid,load_time,>0.02,0.04705140000078245,PASS,Slow login validated
+
+Testcase Name: TC_01_Validating_standard_user
+timestamp,testcase,keyword,item,expected,actual,status,message
+2025-12-14 13:14:20,TC01,verify_login_valid,problem_image,https://www.saucedemo.com/static/media/sl-404.168b1cce10384b857a6f.jpg,https://www.saucedemo.com/static/media/sl-404.168b1cce10384b857a6f.jpg,PASS,Problem image validated
+
+Testcase Name: TC_01_Validating_standard_user
+timestamp,testcase,keyword,item,expected,actual,status,message
+2025-12-14 13:14:21,TC01,verify_login_valid,page_url,Products,Products,PASS,success user validated
+
+Testcase Name: TC_01_Validating_standard_user
+timestamp,testcase,keyword,item,expected,actual,status,message
+2025-12-14 13:14:22,TC01,verify_login_valid,value_mismatch,price!=correct,$3.96,PASS,Value mismatch validated
+
+Testcase Name: TC_02_Validating_non_standard_user
+timestamp,testcase,keyword,item,expected,actual,status,message
+2025-12-14 13:14:22,TC02,verify_login_invalid,error_message,Epic sadface: Username and password do not match any user in this service,Epic sadface: Username and password do not match any user in this service,PASS,Invalid login validated
+
+Testcase Name: TC_02_Validating_non_standard_user
+timestamp,testcase,keyword,item,expected,actual,status,message
+2025-12-14 13:14:23,TC02,verify_login_invalid,error_message,Epic sadface: Username and password do not match any user in this service,Epic sadface: Username and password do not match any user in this service,PASS,Invalid login validated
+
+Testcase Name: TC_02_Validating_non_standard_user
+timestamp,testcase,keyword,item,expected,actual,status,message
+2025-12-14 13:14:24,TC02,verify_login_invalid,error_message,Epic sadface: Username and password do not match any user in this service,Epic sadface: Username and password do not match any user in this service,PASS,Invalid login validated
+
+Testcase Name: TC_02_Validating_non_standard_user
+timestamp,testcase,keyword,item,expected,actual,status,message
+2025-12-14 13:14:24,TC02,verify_login_invalid,error_message,Epic sadface: Username is required,Epic sadface: Username is required,PASS,Invalid login validated
+
+Testcase Name: TC_02_Validating_non_standard_user
+timestamp,testcase,keyword,item,expected,actual,status,message
+2025-12-14 13:14:25,TC02,verify_login_invalid,error_message,Epic sadface: Password is required,Epic sadface: Password is required,PASS,Invalid login validated
+
+Testcase Name: TC_02_Validating_non_standard_user
+timestamp,testcase,keyword,item,expected,actual,status,message
+2025-12-14 13:14:26,TC02,verify_login_invalid,error_message,Epic sadface: Username is required,Epic sadface: Username is required,PASS,Invalid login validated
+
+Testcase Name: TC_04_Validating_cart_icon
+timestamp,testcase,keyword,item,expected,actual,status,message
+2025-12-14 13:14:27,TC04,verify_cart_icon,cart_icon,config.cart_page_url,https://www.saucedemo.com/cart.html,PASS,logout validated
+
+Testcase Name: TC_09_sorting
+timestamp,testcase,keyword,item,expected,actual,status,message
+2025-12-14 13:14:28,TC09,verify_sorting,lohi,"[7.99, 9.99, 15.99, 15.99, 29.99, 49.99]","[7.99, 9.99, 15.99, 15.99, 29.99, 49.99]",PASS,Sorting Low->High verified
+
+Testcase Name: TC_09_sorting
+timestamp,testcase,keyword,item,expected,actual,status,message
+2025-12-14 13:14:29,TC09,verify_sorting,ztoa,"['Test.allTheThings() T-Shirt (Red)', 'Sauce Labs Onesie', 'Sauce Labs Fleece Jacket', 'Sauce Labs Bolt T-Shirt', 'Sauce Labs Bike Light', 'Sauce Labs Backpack']","['Test.allTheThings() T-Shirt (Red)', 'Sauce Labs Onesie', 'Sauce Labs Fleece Jacket', 'Sauce Labs Bolt T-Shirt', 'Sauce Labs Bike Light', 'Sauce Labs Backpack']",PASS,Sorting Z->A verified
+
+Testcase Name: TC_09_sorting
+timestamp,testcase,keyword,item,expected,actual,status,message
+2025-12-14 13:14:30,TC09,verify_sorting,hilo,"[49.99, 29.99, 15.99, 15.99, 9.99, 7.99]","[49.99, 29.99, 15.99, 15.99, 9.99, 7.99]",PASS,Sorting High->Low verified
+
+Testcase Name: TC_09_sorting
+timestamp,testcase,keyword,item,expected,actual,status,message
+2025-12-14 13:14:31,TC09,verify_sorting,atoz,"['Sauce Labs Backpack', 'Sauce Labs Bike Light', 'Sauce Labs Bolt T-Shirt', 'Sauce Labs Fleece Jacket', 'Sauce Labs Onesie', 'Test.allTheThings() T-Shirt (Red)']","['Sauce Labs Backpack', 'Sauce Labs Bike Light', 'Sauce Labs Bolt T-Shirt', 'Sauce Labs Fleece Jacket', 'Sauce Labs Onesie', 'Test.allTheThings() T-Shirt (Red)']",PASS,Sorting A->Z verified
+
+Testcase Name: TC_05_select_random_products
+timestamp,testcase,keyword,item,expected,actual,status,message
+2025-12-14 13:14:32,TC05,random_select_products,Sauce Labs Fleece Jacket,selected product,price 49.99,PASS,Random selection successful
+2025-12-14 13:14:32,TC05,random_select_products,Sauce Labs Onesie,selected product,price 7.99,PASS,Random selection successful
+2025-12-14 13:14:32,TC05,random_select_products,Sauce Labs Bolt T-Shirt,selected product,price 15.99,PASS,Random selection successful
+2025-12-14 13:14:32,TC05,random_select_products,Sauce Labs Backpack,selected product,price 29.99,PASS,Random selection successful
+
+Testcase Name: TC_06_add_to_cart_random_products
+timestamp,testcase,keyword,item,expected,actual,status,message
+2025-12-14 13:14:33,TC06,verify_cart_count,Sauce Labs Fleece Jacket,Add to cart,added to cart,PASS,Add to Cart validation executed
+2025-12-14 13:14:33,TC06,verify_cart_count,Sauce Labs Onesie,Add to cart,added to cart,PASS,Add to Cart validation executed
+2025-12-14 13:14:34,TC06,verify_cart_count,Sauce Labs Bolt T-Shirt,Add to cart,added to cart,PASS,Add to Cart validation executed
+2025-12-14 13:14:34,TC06,verify_cart_count,Sauce Labs Backpack,Add to cart,added to cart,PASS,Add to Cart validation executed
+
+Testcase Name: TC06_verify_cart_count
+timestamp,testcase,keyword,item,expected,actual,status,message
+2025-12-14 13:14:35,TC06,verify_cart_count,Cart Count,4,4,PASS,Cart count validation executed
+
+Testcase Name: TC_10_Reset_App
+timestamp,testcase,keyword,item,expected,actual,status,message
+2025-12-14 13:15:07,TC10,verify_cart_empty,cart_count,0,0,PASS,Cart is empty after Reset App State
+
+Testcase Name: TC_05_select_random_products
+timestamp,testcase,keyword,item,expected,actual,status,message
+2025-12-14 13:15:08,TC05,random_select_products,Sauce Labs Bolt T-Shirt,selected product,price 15.99,PASS,Random selection successful
+2025-12-14 13:15:08,TC05,random_select_products,Sauce Labs Bike Light,selected product,price 9.99,PASS,Random selection successful
+2025-12-14 13:15:08,TC05,random_select_products,Sauce Labs Onesie,selected product,price 7.99,PASS,Random selection successful
+2025-12-14 13:15:08,TC05,random_select_products,Sauce Labs Backpack,selected product,price 29.99,PASS,Random selection successful
+
+Testcase Name: TC_06_add_to_cart_random_products
+timestamp,testcase,keyword,item,expected,actual,status,message
+2025-12-14 13:15:08,TC06,verify_cart_count,Sauce Labs Bolt T-Shirt,Add to cart,added to cart,PASS,Add to Cart validation executed
+2025-12-14 13:15:09,TC06,verify_cart_count,Sauce Labs Bike Light,Add to cart,added to cart,PASS,Add to Cart validation executed
+2025-12-14 13:15:09,TC06,verify_cart_count,Sauce Labs Onesie,Add to cart,added to cart,PASS,Add to Cart validation executed
+2025-12-14 13:15:10,TC06,verify_cart_count,Sauce Labs Backpack,Add to cart,added to cart,PASS,Add to Cart validation executed
+
+Testcase Name: TC06_verify_cart_count
+timestamp,testcase,keyword,item,expected,actual,status,message
+2025-12-14 13:15:10,TC06,verify_cart_count,Cart Count,4,4,PASS,Cart count validation executed
+
+Testcase Name: TC_07_Validate_Cart_Items
+timestamp,testcase,keyword,item,expected,actual,status,message
+2025-12-14 13:15:11,TC07,validate_cart_items,Cart Item Names Match,"['Sauce Labs Backpack', 'Sauce Labs Bike Light', 'Sauce Labs Bolt T-Shirt', 'Sauce Labs Onesie']","['Sauce Labs Backpack', 'Sauce Labs Bike Light', 'Sauce Labs Bolt T-Shirt', 'Sauce Labs Onesie']",PASS,Validating selected vs cart item names
+
+Testcase Name: TC_08_validate_overview_page
+timestamp,testcase,keyword,item,expected,actual,status,message
+2025-12-14 13:15:12,TC08,validate_overview_page,Sauce Labs Bolt T-Shirt,Sauce Labs Bolt T-Shirt,Sauce Labs Bolt T-Shirt,PASS,
+2025-12-14 13:15:12,TC08,validate_overview_page,Sauce Labs Bolt T-Shirt,15.99,15.99,PASS,
+2025-12-14 13:15:12,TC08,validate_overview_page,Sauce Labs Bike Light,Sauce Labs Bike Light,Sauce Labs Bike Light,PASS,
+2025-12-14 13:15:12,TC08,validate_overview_page,Sauce Labs Bike Light,9.99,9.99,PASS,
+2025-12-14 13:15:12,TC08,validate_overview_page,Sauce Labs Onesie,Sauce Labs Onesie,Sauce Labs Onesie,PASS,
+2025-12-14 13:15:12,TC08,validate_overview_page,Sauce Labs Onesie,7.99,7.99,PASS,
+2025-12-14 13:15:12,TC08,validate_overview_page,Sauce Labs Backpack,Sauce Labs Backpack,Sauce Labs Backpack,PASS,
+2025-12-14 13:15:12,TC08,validate_overview_page,Sauce Labs Backpack,29.99,29.99,PASS,
+2025-12-14 13:15:13,TC08,validate_overview_page,OrderSummary,Valid Overview Page,Validated,PASS,Overview validated successfully
+2025-12-14 13:15:13,TC08,validate_order_confirmation',confirmation_message,THANK YOU,Thank you for your order!,PASS,Order confirmation validated
+
+Testcase Name: TC_03_Validating_logout
+timestamp,testcase,keyword,item,expected,actual,status,message
+2025-12-14 13:15:14,TC03,verify_logout,logout,config.base_url,https://www.saucedemo.com/,PASS,logout validated
