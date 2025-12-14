@@ -36,8 +36,8 @@ in JSON, ensuring high reusability, scalability, and minimal code changes.
   - Order confirmation
   - Sorting validation (A→Z, Z→A, Price Low→High, High→Low)
   - Reset app
-* **Keyword-Driven Execution using CSV
-* Data-Driven Testing using JSON** and config files
+* **Keyword-Driven Execution using CSV**
+* **Data-Driven Testing using JSON** and config files
 * Selenium + Pytest based framework
 * Page Object Model (POM)
 * Explicit waits for synchronization
@@ -72,20 +72,32 @@ Below are the detailed test cases automated in this project.
 
 ### **Test_Saucedemo_validation.py**
 **Covered Scenarios**
+
   - **test_tc01_login_valid_keyword_ddt**
         *   Login validation using multiple valid users (JSON-driven)
+    
   - **test_tc02_login_invalid_keyword_ddt**
         *   Login validation using multiple invalid users (JSON-driven)
+    
   - **test_tc03_to_tc10_products_cart_checkout_sorting_reset_logout_keyword_ddt** 
            (Testcase 3 to Testcase 10 is covered in the scenario)
+    
         *   Cart icon visibility
+    
         *   Product sorting validations
+    
         *   Reset app validation
+    
         *   Select random products
+    
         *   Add selected products to cart and Cart count verification
+    
         *   Cart page validation
+    
         *   Overview page product & price validation
+    
         *   Order completion
+    
         *   Logout validation
 
 **Test Case 1 – Validate Login Using Multiple Valid Credentials**
@@ -153,18 +165,30 @@ TC01,6,logout,
 
 **Sample JSON Test Data**
 {
+
   "valid_users": [
+  
     {
       "username": "standard_user",
+      
       "password": "secret_sauce"
+      
     }
+    
   ],
+  
   "invalid_users": [
+  
     {
+    
       "username": "abcd",
+      
       "password": "secret_sauce"
+      
     }
+    
   ]
+  
 }
 
 
@@ -234,119 +258,154 @@ Handles:
 
 ## **Project Structure:**
 
-Project3_Saucedemo_Automation/                        
+Project3_Saucedemo_Automation/     
+
 │
 ├── .venv/                                            
 │   ← Python virtual environment (isolates project dependencies)
+
 │
 ├── keywords/                                         
 │   ← Keyword-driven layer: maps test steps to executable actions
 │
+
 │   ├── keyword_manager.py                            
 │   │   ← Central controller that invokes keyword actions based on CSV steps
 │
+
 │   ├── keyword_step_runner.py                        
 │   │   ← Executes keyword steps sequentially from CSV files
 │
+
 │   ├── keyword_login.py                              
 │   │   ← Keyword implementations related to Login functionality
 │
+
 │   ├── keyword_inventory.py                          
 │   │   ← Keyword implementations for Inventory page actions
 │
 │   ├── keyword_cart.py                               
 │   │   ← Keyword implementations for Cart-related actions
 │
+
 │   ├── keyword_checkout.py                           
 │   │   ← Keyword implementations for Checkout and order completion
 │
+
 ├── locators/                                         
 │   ← Centralized storage for all web element locators
 │
+
 │   └── locators.py                                   
 │       ← Contains XPaths, CSS selectors, and IDs for all application pages
 │
+
 ├── pages/                                            
 │   ← Page Object Model (POM) layer for UI interactions
 │
+
 │   ├── base_page.py                                  
 │   │   ← Common reusable Selenium utilities (clicks, waits, inputs, screenshots)
 │
+
 │   ├── login_page.py                                 
 │   │   ← Login page interactions (username, password, login, error handling)
 │
+
 │   ├── inventory_page.py                             
 │   │   ← Inventory page actions (products, sorting, cart icon, logout)
 │
+
 │   ├── cart_page.py                                  
 │   │   ← Cart page validations (items, price, cart navigation)
 │
+
 │   ├── checkout_page.py                              
 │   │   ← Checkout workflow (user info, overview, finish, confirmation)
 │
+
 ├── Reports/                                          
 │   ← Stores execution reports generated after test runs
 │
+
 │   ├── html/                                         
 │   │   ← Pytest HTML execution reports
 │
+
 │   ├── allure/                                       
 │   │   ← Allure results and generated reports
 │
+
 │   └── csv/                                          
 │       ← CSV execution reports for keyword-level logging
 │
 ├── screenshots/                                      
 │   ← Stores screenshots captured during test execution (pass/fail)
 │
+
 ├── testdata/                                         
 │   ← External test data for Data-Driven Testing (DDT)
 │
+
 │   ├── login_data.json                               
 │   │   ← User credentials for valid and invalid login scenarios
 │
+
 │   ├── config.py                                     
 │   │   ← Application configuration (URLs, paths, browser settings)
 │
+
 │   ├── keywords_login_valid.csv                      
 │   │   ← Keyword-driven steps for valid login scenarios
 │
+
 │   ├── keywords_login_invalid.csv                    
 │   │   ← Keyword-driven steps for invalid login scenarios
 │
 │   ├── keywords_all_tc03_to_tc10.csv                 
 │   │   ← Keyword steps covering inventory, cart, checkout, sorting, reset & logout
 │
+
 ├── tests/                                            
 │   ← Pytest test cases (entry point for execution)
 │
+
 │   └── Test_Saucedemo_validation.py                  
 │       ← Executes keyword-driven tests using CSV + JSON data
 │
+
 ├── utility/                                          
 │   ← Helper and support utilities
 │
+
 │   ├── csvreportlogger.py                            
 │   │   ← Generates structured CSV execution reports with test results
 │
+
 │   └── json_csv_reader.py                            
 │       ← Reads JSON and CSV files for data-driven testing
 │
+
 ├── conftest.py                                       
 │   ← Pytest fixtures (browser setup, teardown, logging)
 │
+
 ├── .gitignore                                        
 │   ← Git ignore rules
 │
+
 ├── pytest.ini                                        
 │   ← Pytest configuration (markers,execution rules)
 │
+
 ├── README.md                                         
 │   ← Project documentation and usage instructions
 │
+
 ├── requirements.txt                                  
 │   ← Python dependencies required to run the framework
 │
+
 └── test_logs.log                                     
     ← Execution logs generated during test runs
 
@@ -437,25 +496,38 @@ allure serve reports/allure-report
     * Errors
     * Browser/driver events
   * Reports are stored in reports folder
+    
     **CSV Execution Report**
             - Stored in: Reports/Execution_Report.csv
+    
             - Includes:
                 * Testcase
+    
                 * Keyword
+    
                 * Expected vs Actual
+    
                 * PASS / FAIL
+    
                 * Failure reason
+    
     **Allure/Html Report**
             - Step-wise execution
+    
             - Screenshots on failure
+    
             - Keyword-level visibility
+    
 
 * Screenshots for failed/passed tests are saved inside the screenshots/ directory.
 
 #### **DDT (Data Driven Testing) and Keyword_driven Testing**
 * Login data from JSON
+  
 * Read keywords from CSV file and log report in CSV file
+  
 * Utils: json_csv_reader.py, csvreportlogger.py
+  
 * Keywords are stored in keywords folder and Keyword steps are stored in testdata location 
 
 ### **Conclusion**
