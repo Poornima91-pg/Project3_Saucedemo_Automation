@@ -113,6 +113,7 @@ Below are the detailed test cases automated in this project.
 * Valid credentials → Login successful -> Login behavior matches expected outcome
 * Invalid credentials → Appropriate error message displayed.
 * Login status validated.
+  
 
 **Test Case 2 – Validate Login Using Multiple Invalid Credentials**
 
@@ -124,6 +125,7 @@ Below are the detailed test cases automated in this project.
   
 **Expected Result:**
 * Invalid credentials → Appropriate error message displayed.
+
 
 **Test Case 3 – Validate Entire Flow And Process Of The Application**
 
@@ -164,6 +166,7 @@ TC01,5,verify_login_success,
 TC01,6,logout,
 
 **Sample JSON Test Data**
+
 {
 
   "valid_users": [
@@ -258,7 +261,7 @@ Handles:
 
 ## **Project Structure:**
 
-Project3_Saucedemo_Automation/     
+Project3_Saucedemo_Automation/    ← Root Folder 
 
 │
 ├── .venv/                                            
@@ -284,6 +287,7 @@ Project3_Saucedemo_Automation/
 │   ├── keyword_inventory.py                          
 │   │   ← Keyword implementations for Inventory page actions
 │
+
 │   ├── keyword_cart.py                               
 │   │   ← Keyword implementations for Cart-related actions
 │
@@ -339,6 +343,7 @@ Project3_Saucedemo_Automation/
 │   └── csv/                                          
 │       ← CSV execution reports for keyword-level logging
 │
+
 ├── screenshots/                                      
 │   ← Stores screenshots captured during test execution (pass/fail)
 │
@@ -362,6 +367,7 @@ Project3_Saucedemo_Automation/
 │   ├── keywords_login_invalid.csv                    
 │   │   ← Keyword-driven steps for invalid login scenarios
 │
+
 │   ├── keywords_all_tc03_to_tc10.csv                 
 │   │   ← Keyword steps covering inventory, cart, checkout, sorting, reset & logout
 │
@@ -498,25 +504,27 @@ allure serve reports/allure-report
   * Reports are stored in reports folder
     
     **CSV Execution Report**
-            - Stored in: Reports/Execution_Report.csv
     
-            - Includes:
-                * Testcase
+    - Stored in: Reports/Execution_Report.csv
     
-                * Keyword
+       - Includes:
+         * Testcase
     
-                * Expected vs Actual
+         * Keyword
     
-                * PASS / FAIL
+         * Expected vs Actual
     
-                * Failure reason
+          * PASS / FAIL
+    
+          * Failure reason
     
     **Allure/Html Report**
-            - Step-wise execution
     
-            - Screenshots on failure
+    - Step-wise execution
     
-            - Keyword-level visibility
+    - Screenshots on failure
+    
+    - Keyword-level visibility
     
 
 * Screenshots for failed/passed tests are saved inside the screenshots/ directory.
